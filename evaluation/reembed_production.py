@@ -1,7 +1,7 @@
 """
-Re-embed the production ChromaDB index with the new nomic-embed-text-v1.5
-model (replacing the old BAAI/bge-base-en-v1.5 embeddings, which are
-incompatible with the new query-time embedding function).
+Re-embed the production ChromaDB index with the current embedding model,
+needed whenever the configured embedding model changes (old and new
+embeddings are not compatible within the same collection).
 
 Designed for a memory-constrained machine:
   - tiny batch size (8 chunks at a time)

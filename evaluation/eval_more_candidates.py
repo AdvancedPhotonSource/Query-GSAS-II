@@ -1,6 +1,6 @@
 """
-A/B eval: Snowflake Arctic Embed and Jina Embeddings v2 vs bge-base baseline,
-on the same 40-question set used in the manuscript.
+A/B eval: embedding model candidates on the same 40-question set used in
+the manuscript.
 Uses direct numpy cosine search against the real production index.
 Run with: /Users/b324240/miniconda3/bin/python evaluation/eval_more_candidates.py
 """
@@ -133,9 +133,6 @@ def main():
         result = run_model(model_name, label, doc_texts, doc_urls, questions)
         all_results.append(result)
 
-    bge_baseline = {"model": "BAAI/bge-base-en-v1.5",
-                    "label": "bge-base-en-v1.5 (baseline, CN - excluded)",
-                    "R@1": 0.500, "R@3": 0.825, "R@6": 0.975, "MRR": 0.661}
     prior = [
         {"model": "nomic-ai/nomic-embed-text-v1.5", "label": "nomic-embed-text-v1.5 (768-dim, US)",
          "R@1": 0.400, "R@3": 0.725, "R@6": 0.875, "MRR": 0.573},
@@ -154,12 +151,12 @@ def main():
     print(f"{'='*60}")
     print(f"{'Model':<44} {'R@1':>6} {'R@3':>6} {'R@6':>6} {'MRR':>6}")
     print("-" * 64)
-    for r in [bge_baseline] + prior + all_results:
+    for r in prior + all_results:
         print(f"{r['label']:<44} {r['R@1']:>6.3f} {r['R@3']:>6.3f} {r['R@6']:>6.3f} {r['MRR']:>6.3f}")
 
     out = Path(__file__).parent / "eval_results_more_candidates.json"
     with open(out, "w") as f:
-        json.dump([bge_baseline] + prior + all_results, f, indent=2)
+        json.dump(prior + all_results, f, indent=2)
     print(f"\nResults saved to {out}")
 
 

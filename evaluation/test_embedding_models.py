@@ -71,8 +71,8 @@ def main():
     print(f"Loaded {len(questions)} questions\n")
 
     models_to_test = [
-        ("BAAI/bge-small-en-v1.5", "BGE-small (384-dim, 67MB)"),
-        ("BAAI/bge-base-en-v1.5",  "BGE-base  (768-dim, 210MB)"),
+        ("nomic-ai/nomic-embed-text-v1.5",     "nomic-embed-text-v1.5 (768-dim, production)"),
+        ("mixedbread-ai/mxbai-embed-large-v1", "mxbai-embed-large-v1 (1024-dim)"),
     ]
 
     from chromadb.utils.embedding_functions import FastEmbedEmbeddingFunction

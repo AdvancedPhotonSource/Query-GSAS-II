@@ -138,22 +138,17 @@ def main():
         result = run_model(model_name, label, doc_texts, doc_urls, questions)
         all_results.append(result)
 
-    # bge-base baseline from today's verified run
-    bge_baseline = {"model": "BAAI/bge-base-en-v1.5",
-                    "label": "bge-base-en-v1.5 (baseline, 768-dim)",
-                    "R@1": 0.500, "R@3": 0.825, "R@6": 0.975, "MRR": 0.661}
-
     print(f"\n\n{'='*60}")
     print("FINAL COMPARISON (5838-chunk full index)")
     print(f"{'='*60}")
     print(f"{'Model':<44} {'R@1':>6} {'R@3':>6} {'R@6':>6} {'MRR':>6}")
     print("-" * 64)
-    for r in [bge_baseline] + all_results:
+    for r in all_results:
         print(f"{r['label']:<44} {r['R@1']:>6.3f} {r['R@3']:>6.3f} {r['R@6']:>6.3f} {r['MRR']:>6.3f}")
 
     out = Path(__file__).parent / "eval_results_arctic.json"
     with open(out, "w") as f:
-        json.dump([bge_baseline] + all_results, f, indent=2)
+        json.dump(all_results, f, indent=2)
     print(f"\nResults saved to {out}")
 
 
