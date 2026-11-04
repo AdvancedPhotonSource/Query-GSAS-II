@@ -312,9 +312,20 @@ def answer_question(question: str, history: list[dict]) -> dict:
     else:
         answer = _answer_anthropic(messages)
 
+    answer = _normalize_step_markers(answer)
     answer = _inject_citations(answer, chunk_texts)
     answer, citations = _renumber_by_appearance(answer, citations)
     return {"answer": answer, "sources": sources, "citations": citations, "backend": backend}
+
+
+def _normalize_step_markers(answer: str) -> str:
+    """Rewrite line-leading "[N] " step numbers as "N. ".
+
+    Models often number steps as "[1] ...", which the renumbering pass would
+    otherwise treat as citation markers and reorder.
+    """
+    import re
+    return re.sub(r'(?m)^(\s*)\[(\d+)\]\s+', r'\1\2. ', answer)
 
 
 def _renumber_by_appearance(answer: str, citations: dict) -> tuple[str, dict]:
