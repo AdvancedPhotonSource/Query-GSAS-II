@@ -1,8 +1,9 @@
 # gsas2-query — GSAS-II Documentation Assistant
 
-Semantic search + AI answers over the full GSAS-II documentation set:
-**129 HTML pages** (home, help, and all 62 tutorials) plus the
-**Programmer's Guide** and **Powder Crystallography** book PDFs.
+Semantic search + AI answers over the GSAS-II documentation set:
+**128 HTML pages** by default (home, help, and all 64 tutorials), with the
+**Developer's Guide** and **Powder Crystallography textbook** available as
+optional additions (see [Doc sources](#doc-sources)).
 
 Answers include **inline citations** — every `[N]` in the response is a
 clickable link to the exact documentation section that supported that sentence.
@@ -109,20 +110,26 @@ LLAMA_CPP_MODEL=/path/to/Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf
 
 ## First-time setup — index the documentation
 
-Run once, or again when the docs are updated. Fetches ~130 web pages and 2 PDFs,
-embeds everything locally. Takes ~10–20 minutes.
+Run once, or again when the docs are updated. Fetches ~128 HTML pages
+(home, help, and all tutorials) and embeds everything locally.
+Takes roughly 10–20 minutes.
 
-By default the index is stored in `~/.GSASII/gsas_query/chroma_db`
-(see [User data directory](#userdatadirectory) for details).
+By default the index is stored in `~/.GSASII/query_gsas2/chroma_db`
+(see [User data directory](#user-data-directory) for details).
 
 ```bash
-gsas2-query --setup              # all sources (HTML + PDFs)
-gsas2-query --setup --html-only  # skip PDFs, faster (~5 min)
+gsas2-query --setup              # default sources (home, help, tutorials)
+gsas2-query --setup --html-only  # skip PDF ingestion (PDFs are not used by default anyway)
 gsas2-query --setup --reset      # drop index and rebuild from scratch
 ```
 
-HTML-only index is 21 Mb. With GSAS-II Programmer's Guide, 41 Mb; with
-textbook as well, 53 Mb.
+The default index is tens of MB. The Developer's Guide and Powder
+Crystallography textbook are not included by the `gsas2-query` CLI's
+`--setup` — they're opt-in via the standalone ingestion script
+(`python -m gsas_query.ingest --manual --book`), which is what builds the
+full ~324-source, ~65 MB index described in the project's paper and used
+for the pre-built index released on GitHub (see
+[Re-indexing when docs update](#re-indexing-when-docs-update)).
 
 ---
 
@@ -148,7 +155,7 @@ gsas2-query
 GSAS-II Documentation Assistant
 ════════════════════════════════════════════════════════════════════════════════
 
-Knowledge base: 3,847 indexed chunks.
+Knowledge base: 2,336 indexed chunks.
 LLM backend: ollama
 Type your question and press Enter. 'clear' resets history, 'quit' exits.
 
@@ -253,19 +260,28 @@ relevance scores.
 
 ## Doc sources
 
-| Category | Count |
-|---|---|
-| Home / installation pages | 22 |
-| Help pages (all sections) | 42 |
-| Tutorials | 62 |
-| Programmer's Guide (PDF, readthedocs) | 1 |
-| Powder Crystallography book (PDF, auto-fetches latest release) | 1 |
-| **Total** | **128 sources** |
+| Category | Count | Included by default? |
+|---|---|---|
+| Home / installation pages | 22 | Yes |
+| Help pages (all sections) | 42 | Yes |
+| Tutorials (resolved dynamically) | 64 | Yes |
+| **Default total** | **128 sources** | |
+| Developer's Guide (ReadTheDocs HTML) | 23 | Only with `--manual` |
+| Powder Crystallography textbook (HTML) | 173 | Only with `--book` |
+| **Full total (with `--manual --book`)** | **324 sources** | |
 
 All HTML sources are fetched from
 `https://advancedphotonsource.github.io/GSAS-II-tutorials/`.
-The book PDF is fetched from the latest GitHub release of
-[briantoby/PowderCrystallography](https://github.com/briantoby/PowderCrystallography/releases).
+Tutorial URLs are resolved dynamically from the GSAS-II repository at
+ingest time, so this count grows automatically as new tutorials are added.
+The Developer's Guide is fetched from
+[gsas-ii.readthedocs.io](https://gsas-ii.readthedocs.io), and the textbook
+from the latest GitHub Pages build of
+[briantoby/PowderCrystallography](https://github.com/briantoby/PowderCrystallography).
+Both `--manual` and `--book` are flags on the standalone
+`gsas_query.ingest` module (see
+[First-time setup](#first-time-setup--index-the-documentation)); they are
+not currently exposed as `gsas2-query --setup` flags.
 
 ---
 
@@ -298,7 +314,7 @@ curl -X POST http://localhost:8000/ingest -H "X-Admin-Key: your-key"
 
 ## User data directory
 
-The ChromaDB index is stored at `~/.GSASII/gsas_query/chroma_db` by default.
+The ChromaDB index is stored at `~/.GSASII/query_gsas2/chroma_db` by default.
 Override with the `GSAS_QUERY_DATA_DIR` environment variable:
 
 ```bash

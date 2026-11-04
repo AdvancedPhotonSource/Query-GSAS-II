@@ -21,16 +21,38 @@ REQUEST_DELAY = 0.5
 
 def get_collection(reset: bool = False):
     import chromadb
+    from ._embed import get_model_id
+
     client = chromadb.PersistentClient(path=get_chroma_path())
+    current_model = get_model_id()
+
     if reset:
         try:
             client.delete_collection(COLLECTION_NAME)
             print("Dropped existing collection.")
         except Exception:
             pass
+    else:
+        try:
+            existing = client.get_collection(COLLECTION_NAME)
+        except Exception:
+            existing = None
+        if existing is not None and existing.count() > 0:
+            stored_model = (existing.metadata or {}).get("embedding_model") or (
+                "unknown (pre-dates embedding-model tracking)"
+            )
+            if stored_model != current_model:
+                raise RuntimeError(
+                    f"Existing index at {get_chroma_path()} was built with "
+                    f"embedding model '{stored_model}', but the active model "
+                    f"is '{current_model}'. Incrementally adding new chunks "
+                    "would mix incompatible vector spaces in one collection. "
+                    "Run with --reset to rebuild the index from scratch."
+                )
+
     return client.get_or_create_collection(
         name=COLLECTION_NAME,
-        metadata={"hnsw:space": "cosine"},
+        metadata={"hnsw:space": "cosine", "embedding_model": current_model},
     )
 
 

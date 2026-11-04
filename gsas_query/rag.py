@@ -51,7 +51,23 @@ Guidelines:
 @lru_cache(maxsize=1)
 def _get_collection() -> chromadb.Collection:
     client = chromadb.PersistentClient(path=get_chroma_path())
-    return client.get_or_create_collection(COLLECTION_NAME)
+    collection = client.get_or_create_collection(COLLECTION_NAME)
+
+    if collection.count() > 0:
+        from ._embed import get_model_id
+        current_model = get_model_id()
+        stored_model = (collection.metadata or {}).get("embedding_model")
+        if stored_model != current_model:
+            raise RuntimeError(
+                f"The index at {get_chroma_path()} was built with embedding "
+                f"model '{stored_model or 'unknown (pre-dates embedding-model tracking)'}', "
+                f"but the active model is '{current_model}'. Queries would be "
+                "embedded in a different vector space than the stored "
+                "documents, producing meaningless results. Run "
+                "`gsas2-query --setup --reset` to rebuild the index."
+            )
+
+    return collection
 
 
 def _retrieve(question: str) -> tuple[str, list[dict], dict[str, dict], list[str]]:
