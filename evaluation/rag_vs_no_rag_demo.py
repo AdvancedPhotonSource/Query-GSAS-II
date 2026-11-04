@@ -109,7 +109,7 @@ def main():
         results.append({
             "id": item["id"], "question": item["q"],
             "rag_answer": rag_result["answer"],
-            "rag_sources": [s["url"] for s in rag_result["sources"]],
+            "rag_sources": [c["url"] for c in rag_result["citations"].values()],
             "no_rag_answer": no_rag,
         })
 

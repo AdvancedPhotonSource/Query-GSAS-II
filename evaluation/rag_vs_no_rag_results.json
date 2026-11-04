@@ -44,11 +44,11 @@
   {
     "id": "H4",
     "question": "Where in the GSAS-II GUI do you set a fixed background using manually-picked points, as opposed to a polynomial background function?",
-    "rag_answer": "According to the context from [1], to set a fixed background using manually-picked points, you need to:\n\n1. Open the Background tree entry for one of the histograms. [2]\n2. Press the \"Compute auto background\" button to generate the initial background. [2]\n3. Use the Fixed Points menu commands (Add, Move, or Delete) to adjust the manual background points as needed. [1]\n\nThis approach allows you to define specific locations for the fixed background points, which can then be used to fit the background curve using the menu command or button. [1]\n\nNote that this method is different from setting a polynomial background function, where you would use the \"Add peaks\" or \"Peak List\" options in the GSAS-II GUI. [3]",
+    "rag_answer": "To set a fixed background using manually-picked points in GSAS-II, you can follow these steps: [1]\n\n1. Open the Background tree entry for one of the histograms. Any will do for this, but I used the first. [2]\n\n2. Position/resize the two GSAS-II windows so that most of the plot window and the main GSAS-II window are both visible. [2]\n\n3. Then press the \u201cCompute auto background\u201d button. [2]\n\n4. The pop-up window labelled \u201cCompute autobackground\u201d has shifted slightly. The \u201cauto-background\u201d computation is performed immediately and is shown in the plot window, where the blue \u201cplus\u201d signs indicate data and the red line is the computed background: [2]\n\n5. Press the \u201cSet Fixed Points & Fit\u201d button.\n\nThis will allow you to manually pick points for your fixed background using the red diamond markers on the plot. You can add new points by clicking in the desired location, move existing points by dragging them, or delete points by clicking on the point to be deleted. [1]",
     "rag_sources": [
+      "https://advancedphotonsource.github.io/GSAS-II-tutorials/help/powderbkg.html",
       "https://advancedphotonsource.github.io/GSAS-II-tutorials/AutoBkg/AutoBkg.html",
       "https://gsas-ii.readthedocs.io/en/latest/GSASIIscriptable.html",
-      "https://advancedphotonsource.github.io/GSAS-II-tutorials/help/powderbkg.html",
       "https://advancedphotonsource.github.io/GSAS-II-tutorials/BkgFit/FitBkgTut.htm",
       "https://briantoby.github.io/PowderCrystallography/HTML-templatese61.html",
       "https://gsas-ii.readthedocs.io/en/latest/GSASIIGUI.html"
