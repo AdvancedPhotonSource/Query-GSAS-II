@@ -58,15 +58,12 @@ QUESTIONS = [
              "what happens if you try?",
     },
     {
-        "id": "H7",
-        "q": "Does GSAS-II support anisotropic peak broadening via spherical "
-             "harmonics, and if so, under what tab/dialog is it configured?",
-    },
-    {
         "id": "H8",
-        "q": "What GSAS-II tutorial demonstrates combined X-ray and neutron "
-             "(CW/TOF) joint refinement, and what is unique about how shared "
-             "phase parameters are linked between the two histograms?",
+        "q": "In the GSAS-II tutorial that jointly refines X-ray and CW-neutron "
+             "powder data for PbSO4, which specific hydrostatic/elastic strain "
+             "parameters (D11, D22, D33) are refined to account for the two "
+             "histograms having different lattice parameters, and what is the "
+             "title of that tutorial?",
     },
 ]
 
