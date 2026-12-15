@@ -103,8 +103,18 @@ Set the model path in your `.env` or environment:
 LLAMA_CPP_MODEL=/path/to/Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf
 # Optional tuning:
 # LLAMA_CPP_N_CTX=4096       # context window (default: 4096)
-# LLAMA_CPP_MAX_TOKENS=1500  # max tokens to generate (default: 1500)
+# LLAMA_CPP_MAX_TOKENS=800   # max tokens to generate (default: 800)
+# LLAMA_CPP_N_GPU_LAYERS=-1  # layers offloaded to the GPU (default: -1 = all;
+#                            # 0 = CPU only; ignored by CPU-only builds)
+# LLAMA_CPP_FLASH_ATTN=1     # flash attention (default: on; 0 = off;
+#                            # ignored by llama-cpp-python releases without it)
 ```
+
+In the desktop assistant, answers from the `llama_cpp` and `ollama`
+backends appear as they are written. Citation markers are attached when
+the answer is complete, and the final answer replaces the draft. Programs
+calling `answer_question()` can stream the same way by passing an
+`on_token` callback.
 
 ---
 
@@ -246,6 +256,33 @@ gsas2-query --backend retrieval "What is Le Bail extraction?"
 gsas2-query --backend ollama --model mistral "How do I index peaks?"
 gsas2-query --backend llama_cpp --model /path/to/model.gguf "How do I refine a structure?"
 ```
+
+---
+
+## Query spelling and notation
+
+Before retrieval, each question is checked in two ways:
+
+- **Spelling.** A word that never occurs in the indexed documentation but is
+  within one or two letters of a word that does is corrected
+  (`equivelance` → `equivalence`). The vocabulary comes from the
+  documentation itself, so GSAS-II terms such as `Mustrain` or `Uiso` are
+  never "corrected", and API names and acronyms are left alone.
+- **Notation.** Notation the documentation writes differently, such as
+  `f'`, `f''`, `fprime`, `U(iso)` or `Biso`, is also searched for in the
+  documentation's own wording (for `f'`: anomalous dispersion, resonant
+  scattering factor, real component of the form factor).
+
+Any change is shown in italics at the top of the answer. The vocabulary is
+built on the first query (under a second) and cached as
+`query_vocabulary.json` beside the index.
+
+Optionally, set `GSAS_QUERY_REWRITE=1` to have the language model also
+rewrite each question as a documentation search query. The rewrite is added
+to the search alongside the question, not substituted for it, so a poor
+rewrite cannot drop the user's own wording. It costs one extra model call
+per question, so it is off by default and best used with a fast backend
+(Ollama on a GPU, or Anthropic).
 
 ---
 

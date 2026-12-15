@@ -4,6 +4,7 @@ now re-embedded with nomic-embed-text-v1.5. Uses the real rag._retrieve()
 code path (not a standalone numpy comparison) so these numbers reflect
 exactly what a user would get.
 """
+import argparse
 import json
 import sys
 from pathlib import Path
@@ -15,8 +16,8 @@ from gsas_query.rag import _retrieve
 QUESTIONS_PATH = Path(__file__).parent / "questions.json"
 
 
-def load_questions():
-    with open(QUESTIONS_PATH) as f:
+def load_questions(path=QUESTIONS_PATH):
+    with open(path) as f:
         return json.load(f)["questions"]
 
 
@@ -41,7 +42,13 @@ def reciprocal_rank(urls, gt_urls):
 
 
 def main():
-    questions = load_questions()
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--out", default=str(Path(__file__).parent / "eval_results_nomic_production.json"),
+                    help="where to write the results JSON")
+    ap.add_argument("--questions", default=str(QUESTIONS_PATH),
+                    help="evaluation set (default: questions.json)")
+    args = ap.parse_args()
+    questions = load_questions(args.questions)
     print(f"Loaded {len(questions)} questions\n")
 
     cats = {}
@@ -88,7 +95,7 @@ def main():
             print(f"{cat:<22} {cats[cat]['n']:>4} {r1c:>6.3f} {r3c:>6.3f} {r6c:>6.3f} {mrrc:>6.3f}")
             summary[cat] = {"n": cats[cat]["n"], "recall@1": r1c, "recall@3": r3c, "recall@6": r6c, "mrr": mrrc}
 
-    out = Path(__file__).parent / "eval_results_nomic_production.json"
+    out = Path(args.out)
     with open(out, "w") as f:
         json.dump({"summary": summary, "per_question": per_question}, f, indent=2)
     print(f"\nResults saved to {out}")
