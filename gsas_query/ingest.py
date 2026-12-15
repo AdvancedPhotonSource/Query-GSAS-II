@@ -19,6 +19,22 @@ OVERLAP_CHARS = 150
 REQUEST_DELAY = 0.5
 EMBED_BATCH = 32        # chunks per embedding call; bounds peak memory
 
+# What is given to the embedding model for each passage.  Since 0.4.3 the
+# page title and section heading are prepended to the passage text before it
+# is embedded (the stored passage is unchanged, and queries are embedded as
+# before).  On the 40-question evaluation set this raised Recall@6 from 0.850
+# to 0.975, and it also improved a separately written held-out set; see
+# evaluation/experiments_v043/README.md.  Stored as collection metadata so
+# that passages embedded in different ways are never mixed in one index.
+PASSAGE_FORMAT = "title+section"
+
+
+def embedding_text(title: str, section: str, chunk: str) -> str:
+    """Text given to the embedding model for one passage."""
+    title, section = (title or "").strip(), (section or "").strip()
+    head = f"{title} | {section}" if section and section != title else title
+    return f"{head}\n{chunk}" if head else chunk
+
 # Source pages that could not be fetched during this run (url, reason).
 FAILED_SOURCES: list[tuple[str, str]] = []
 
@@ -53,10 +69,19 @@ def get_collection(reset: bool = False):
                     "would mix incompatible vector spaces in one collection. "
                     "Run with --reset to rebuild the index from scratch."
                 )
+            stored_format = (existing.metadata or {}).get("passage_format", "text only")
+            if stored_format != PASSAGE_FORMAT:
+                raise RuntimeError(
+                    f"Existing index at {get_chroma_path()} embeds passages as "
+                    f"'{stored_format}', but this version embeds them as "
+                    f"'{PASSAGE_FORMAT}'. Run with --reset to rebuild the "
+                    "index from scratch."
+                )
 
     return client.get_or_create_collection(
         name=COLLECTION_NAME,
-        metadata={"hnsw:space": "cosine", "embedding_model": current_model},
+        metadata={"hnsw:space": "cosine", "embedding_model": current_model,
+                  "passage_format": PASSAGE_FORMAT},
     )
 
 
@@ -184,7 +209,7 @@ def ingest_html_source(source: dict, collection, model):
 
     records: dict[str, tuple] = {}
     if pending:
-        texts = [p[1] for p in pending]
+        texts = [embedding_text(m["title"], m["section"], c) for _, c, m in pending]
         embeddings = []
         for b in range(0, len(texts), EMBED_BATCH):
             embeddings.extend(model(texts[b:b + EMBED_BATCH]))
@@ -255,7 +280,8 @@ def ingest_pdf_source(source: dict, collection, model):
             })
 
     if pending_ids:
-        embeddings = model(pending_docs)
+        embeddings = model([embedding_text(m["title"], m["section"], d)
+                            for d, m in zip(pending_docs, pending_metas)])
         collection.upsert(
             ids=pending_ids,
             documents=pending_docs,
