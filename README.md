@@ -106,7 +106,15 @@ LLAMA_CPP_MODEL=/path/to/Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf
 # LLAMA_CPP_MAX_TOKENS=800   # max tokens to generate (default: 800)
 # LLAMA_CPP_N_GPU_LAYERS=-1  # layers offloaded to the GPU (default: -1 = all;
 #                            # 0 = CPU only; ignored by CPU-only builds)
+# LLAMA_CPP_FLASH_ATTN=1     # flash attention (default: on; 0 = off;
+#                            # ignored by llama-cpp-python releases without it)
 ```
+
+In the desktop assistant, answers from the `llama_cpp` and `ollama`
+backends appear as they are written. Citation markers are attached when
+the answer is complete, and the final answer replaces the draft. Programs
+calling `answer_question()` can stream the same way by passing an
+`on_token` callback.
 
 ---
 
