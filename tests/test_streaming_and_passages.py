@@ -1,4 +1,4 @@
-"""Tests for the 0.4.3 changes: passages embedded with their title and section,
+"""Tests for the 0.4.2 changes: passages embedded with their title and section,
 streamed answers, and the flash-attention option."""
 import sys
 import types

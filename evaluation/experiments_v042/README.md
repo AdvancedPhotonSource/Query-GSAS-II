@@ -1,8 +1,9 @@
-# Retrieval and latency experiments after 0.4.2
+# Retrieval and latency experiments for 0.4.2
 
-These experiments test whether retrieval accuracy and response time can be
-improved beyond version 0.4.2. They were run on 2026-12-14 against the 0.4.2
-index (`~/.GSASII/query_gsas2_v042`: December 2026 documentation, 5,818
+These experiments test whether retrieval accuracy and response time could be
+improved further during the 0.4.2 revision, after the word-boundary chunker
+was in place. They were run on 2026-12-14 against an index built with that
+chunker (`~/.GSASII/query_gsas2_v042`: December 2026 documentation, 5,818
 passages, 334 pages). The index was only read.
 
 ## Question sets
@@ -21,14 +22,14 @@ passages, 334 pages). The index was only read.
 All variants are scored with the hit rule from
 `../eval_production_nomic.py`, using exact cosine search in numpy.
 ChromaDB's approximate search gives marginally different ranks: the
-production 0.4.2 run gave 0.325 / 0.725 / 0.850 / 0.529 on the 40-question
+production run with that index gave 0.325 / 0.725 / 0.850 / 0.529 on the 40-question
 set against 0.300 / 0.750 / 0.850 / 0.520 here, with the same six misses.
 The parameters were fixed before any variant was run, and every variant
 that was run is in `results_dev.json` and `results_heldout.json`.
 
 | Variant | 40-question set: R@1 / R@3 / R@6 / MRR | Held-out set (24): R@1 / R@3 / R@6 / MRR |
 |---|---|---|
-| Embeddings (0.4.2 method) | 0.300 / 0.750 / 0.850 / 0.520 | 0.708 / 0.875 / 0.917 / 0.795 |
+| Embeddings (method before these experiments) | 0.300 / 0.750 / 0.850 / 0.520 | 0.708 / 0.875 / 0.917 / 0.795 |
 | + BM25 fusion (RRF, k=60) | 0.425 / 0.775 / 0.950 / 0.621 | 0.708 / 0.875 / 0.917 / 0.792 |
 | + BM25 fusion + cross-encoder rerank | 0.775 / 0.925 / 0.925 / 0.842 | 0.667 / 0.833 / 0.917 / 0.762 |
 | Title and section embedded with each passage | 0.725 / 0.925 / 0.975 / 0.827 | 0.750 / 0.917 / 0.917 / 0.833 |
@@ -65,7 +66,7 @@ models. Values below are medians over the five later queries.
 
 | Setting | CPU: first text / total / tokens per s | GPU: first text / total / tokens per s |
 |---|---|---|
-| Current (0.4.2) | 12.7 s / 30.8 s / 17.5 | 2.0 s / 6.3 s / 63.9 |
+| Before (llama-cpp defaults) | 12.7 s / 30.8 s / 17.5 | 2.0 s / 6.3 s / 63.9 |
 | Flash attention + 8 threads | 9.6 s / 30.3 s / 15.3 | 2.0 s / 6.0 s / 73.9 |
 | Flash attention, 8 threads for the prompt only | 9.2 s / 25.9 s* / 15.9 | n/a |
 | 8 threads for the prompt only, no flash attention | 13.0 s / 30.8 s / 17.7 | 2.0 s / 6.4 s / 63.1 |

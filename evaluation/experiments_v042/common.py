@@ -1,4 +1,4 @@
-"""Shared helpers for the 0.4.3 retrieval and latency experiments.
+"""Shared helpers for the 0.4.2 retrieval and latency experiments.
 
 The 0.4.2 index (~/.GSASII/query_gsas2_v042) is read once and cached here as
 numpy arrays, so every retrieval variant is scored from the same passages

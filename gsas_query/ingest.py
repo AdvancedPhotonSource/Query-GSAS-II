@@ -19,12 +19,12 @@ OVERLAP_CHARS = 150
 REQUEST_DELAY = 0.5
 EMBED_BATCH = 32        # chunks per embedding call; bounds peak memory
 
-# What is given to the embedding model for each passage.  Since 0.4.3 the
+# What is given to the embedding model for each passage.  Since 0.4.2 the
 # page title and section heading are prepended to the passage text before it
 # is embedded (the stored passage is unchanged, and queries are embedded as
 # before).  On the 40-question evaluation set this raised Recall@6 from 0.850
 # to 0.975, and it also improved a separately written held-out set; see
-# evaluation/experiments_v043/README.md.  Stored as collection metadata so
+# evaluation/experiments_v042/README.md.  Stored as collection metadata so
 # that passages embedded in different ways are never mixed in one index.
 PASSAGE_FORMAT = "title+section"
 
