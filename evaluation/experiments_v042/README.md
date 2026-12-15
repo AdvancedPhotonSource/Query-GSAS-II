@@ -10,8 +10,10 @@ passages, 334 pages). The index was only read.
 
 - `../questions_v042.json`: the 40 questions used in the paper, with the
   answer key updated for the December documentation.
-- `questions_heldout.json`: 24 new questions, written independently for this
-  experiment by someone who did not see the retrieval methods. Each question
+- `questions_heldout.json`: 24 new questions, written for this experiment by
+  an AI agent (Claude) that had not seen the retrieval methods, and not yet
+  reviewed by a GSAS-II expert. It is a development check, not part of the
+  evaluation reported in the paper. Each question
   lists every page that contains its answer, with a supporting quote. Most
   list several pages (about 4 on average), so hits are easier and absolute
   recall is higher than on the 40-question set. Compare methods within one
