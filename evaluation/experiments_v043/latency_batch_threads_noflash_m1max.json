@@ -1,0 +1,160 @@
+{
+ "model": "Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+ "processor": "Apple M1 Max",
+ "performance_cores": 8,
+ "max_tokens": 800,
+ "questions": [
+  "How do you set a value of fprime for an atom?",
+  "How do I set up a sequential refinement?",
+  "How do I refine the background with a Chebyshev polynomial?",
+  "What does Mustrain describe and how do I refine it?",
+  "How do I export a CIF file after a Rietveld refinement?",
+  "How do I calibrate an area detector with a LaB6 standard?"
+ ],
+ "runs": {
+  "batch-threads-noflash cpu": {
+   "summary": {
+    "first_query_total_s": 30.39,
+    "first_query_first_token_s": 20.14,
+    "later_total_median_s": 30.84,
+    "later_first_token_median_s": 13.01,
+    "later_tokens_per_s_median": 17.7,
+    "later_answer_words_median": 221
+   },
+   "rows": [
+    {
+     "question": "How do you set a value of fprime for an atom?",
+     "total_s": 30.39,
+     "first_token_s": 20.14,
+     "prompt_s": 17.18,
+     "generation_s": 10.25,
+     "tokens": 178,
+     "tokens_per_s": 17.4,
+     "answer_words": 154
+    },
+    {
+     "question": "How do I set up a sequential refinement?",
+     "total_s": 26.83,
+     "first_token_s": 12.76,
+     "prompt_s": 12.74,
+     "generation_s": 14.07,
+     "tokens": 251,
+     "tokens_per_s": 17.8,
+     "answer_words": 181
+    },
+    {
+     "question": "How do I refine the background with a Chebyshev polynomial?",
+     "total_s": 29.2,
+     "first_token_s": 13.53,
+     "prompt_s": 13.5,
+     "generation_s": 15.67,
+     "tokens": 276,
+     "tokens_per_s": 17.6,
+     "answer_words": 207
+    },
+    {
+     "question": "What does Mustrain describe and how do I refine it?",
+     "total_s": 30.84,
+     "first_token_s": 13.01,
+     "prompt_s": 12.99,
+     "generation_s": 17.82,
+     "tokens": 315,
+     "tokens_per_s": 17.7,
+     "answer_words": 221
+    },
+    {
+     "question": "How do I export a CIF file after a Rietveld refinement?",
+     "total_s": 31.99,
+     "first_token_s": 11.58,
+     "prompt_s": 11.56,
+     "generation_s": 20.4,
+     "tokens": 361,
+     "tokens_per_s": 17.7,
+     "answer_words": 251
+    },
+    {
+     "question": "How do I calibrate an area detector with a LaB6 standard?",
+     "total_s": 32.7,
+     "first_token_s": 13.71,
+     "prompt_s": 13.69,
+     "generation_s": 18.99,
+     "tokens": 332,
+     "tokens_per_s": 17.5,
+     "answer_words": 223
+    }
+   ]
+  },
+  "batch-threads-noflash gpu": {
+   "summary": {
+    "first_query_total_s": 5.38,
+    "first_query_first_token_s": 3.02,
+    "later_total_median_s": 6.39,
+    "later_first_token_median_s": 1.97,
+    "later_tokens_per_s_median": 63.1,
+    "later_answer_words_median": 216
+   },
+   "rows": [
+    {
+     "question": "How do you set a value of fprime for an atom?",
+     "total_s": 5.38,
+     "first_token_s": 3.02,
+     "prompt_s": 2.05,
+     "generation_s": 2.36,
+     "tokens": 171,
+     "tokens_per_s": 72.4,
+     "answer_words": 146
+    },
+    {
+     "question": "How do I set up a sequential refinement?",
+     "total_s": 5.99,
+     "first_token_s": 1.76,
+     "prompt_s": 1.74,
+     "generation_s": 4.23,
+     "tokens": 267,
+     "tokens_per_s": 63.1,
+     "answer_words": 216
+    },
+    {
+     "question": "How do I refine the background with a Chebyshev polynomial?",
+     "total_s": 6.39,
+     "first_token_s": 2.29,
+     "prompt_s": 2.27,
+     "generation_s": 4.1,
+     "tokens": 260,
+     "tokens_per_s": 63.5,
+     "answer_words": 186
+    },
+    {
+     "question": "What does Mustrain describe and how do I refine it?",
+     "total_s": 7.72,
+     "first_token_s": 1.97,
+     "prompt_s": 1.94,
+     "generation_s": 5.76,
+     "tokens": 343,
+     "tokens_per_s": 59.6,
+     "answer_words": 252
+    },
+    {
+     "question": "How do I export a CIF file after a Rietveld refinement?",
+     "total_s": 5.55,
+     "first_token_s": 1.86,
+     "prompt_s": 1.83,
+     "generation_s": 3.7,
+     "tokens": 234,
+     "tokens_per_s": 63.3,
+     "answer_words": 168
+    },
+    {
+     "question": "How do I calibrate an area detector with a LaB6 standard?",
+     "total_s": 7.16,
+     "first_token_s": 2.39,
+     "prompt_s": 2.37,
+     "generation_s": 4.76,
+     "tokens": 297,
+     "tokens_per_s": 62.3,
+     "answer_words": 227
+    }
+   ]
+  }
+ }
+}
