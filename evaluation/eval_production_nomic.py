@@ -16,8 +16,8 @@ from gsas_query.rag import _retrieve
 QUESTIONS_PATH = Path(__file__).parent / "questions.json"
 
 
-def load_questions():
-    with open(QUESTIONS_PATH) as f:
+def load_questions(path=QUESTIONS_PATH):
+    with open(path) as f:
         return json.load(f)["questions"]
 
 
@@ -45,8 +45,10 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default=str(Path(__file__).parent / "eval_results_nomic_production.json"),
                     help="where to write the results JSON")
+    ap.add_argument("--questions", default=str(QUESTIONS_PATH),
+                    help="evaluation set (default: questions.json)")
     args = ap.parse_args()
-    questions = load_questions()
+    questions = load_questions(args.questions)
     print(f"Loaded {len(questions)} questions\n")
 
     cats = {}
