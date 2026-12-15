@@ -103,7 +103,9 @@ Set the model path in your `.env` or environment:
 LLAMA_CPP_MODEL=/path/to/Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf
 # Optional tuning:
 # LLAMA_CPP_N_CTX=4096       # context window (default: 4096)
-# LLAMA_CPP_MAX_TOKENS=1500  # max tokens to generate (default: 1500)
+# LLAMA_CPP_MAX_TOKENS=800   # max tokens to generate (default: 800)
+# LLAMA_CPP_N_GPU_LAYERS=-1  # layers offloaded to the GPU (default: -1 = all;
+#                            # 0 = CPU only; ignored by CPU-only builds)
 ```
 
 ---

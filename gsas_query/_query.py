@@ -162,6 +162,56 @@ def correct_spelling(question: str, vocab: Counter) -> tuple[str, list[tuple[str
     return corrected, corrections
 
 
+# ── Rare query terms (for passage selection) ─────────────────────────────────
+
+RARE_TERM_MAX_COUNT = 30    # terms at most this frequent in the docs are "rare"
+
+# Common English words that are never distinctive, however rarely the
+# documentation happens to use them.
+COMMON_WORDS = frozenset("""
+a about above after again against all also am an and any are as at be because
+been before being below between both but by can could did do does doing done
+down during each either else even ever every few for from further get gets
+getting give given go goes going got had has have having he her here hers
+him his how however i if in into is it its itself just keep know let like
+make makes making many may me might more most much must my need needs no nor
+not now of off often on once one only or other our out over own please put
+quite rather really right said same say see seem should show so some such
+sure take than that the their them then there these they thing things this
+those through to too two three under until up upon us use used uses using
+very want wants was way we well were what when where whether which while who
+whom why will with within without would yes yet you your
+apply applies applied applying add adding change changing choose create
+creating explain find finding help look looking mean means open run running
+set setting sets start started starting tell try trying work working works
+differ handle handling interpret loading perform ready solve unknown versus
+""".split())
+
+
+def rare_terms(question: str, vocab: Counter | None,
+               max_count: int = RARE_TERM_MAX_COUNT) -> list[str]:
+    """Distinctive words of the question: those that occur in the
+    documentation, but rarely.  Short parameter names such as "eA" are
+    poorly represented by dense embeddings, so retrieval uses these terms to
+    choose which passage of a retrieved page to show (see rag._retrieve)."""
+    if not vocab:
+        return []
+    out = []
+    for word in WORD_RE.findall(question):
+        w = word.lower()
+        if (len(w) >= 2 and w not in COMMON_WORDS
+                and 0 < vocab.get(w, 0) <= max_count and w not in out):
+            out.append(w)
+    return out
+
+
+def term_pattern(terms: list[str]) -> re.Pattern | None:
+    if not terms:
+        return None
+    return re.compile(r"(?<![A-Za-z0-9_])(" + "|".join(map(re.escape, terms))
+                      + r")(?![A-Za-z0-9_])", re.IGNORECASE)
+
+
 # ── Notation expansion ───────────────────────────────────────────────────────
 
 # Each entry: (pattern matched against the question, label shown to the

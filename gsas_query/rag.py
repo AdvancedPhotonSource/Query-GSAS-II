@@ -15,6 +15,7 @@ Supported LLM_BACKEND values:
 """
 
 import os
+import re
 from functools import lru_cache
 
 import chromadb
@@ -42,7 +43,7 @@ Guidelines:
   by inserting the number in brackets (e.g. "Open the Phase tab [1] and select..."). \
   Place the citation immediately after the sentence or clause it supports. Do NOT add \
   a separate references section at the end. Do NOT reproduce the raw "[Source: ...]" \
-  labels from the context — use only the numeric [N] markers.
+  labels from the context — use only numeric markers such as [1], [2].
 - If the provided context does not contain enough information to answer, say so clearly \
   and suggest which tutorial might cover the topic.
 - Do not fabricate parameter names, menu paths, or file formats.
@@ -114,6 +115,9 @@ def _retrieve(question: str) -> tuple[str, list[dict], dict[str, dict], list[str
         # ChromaDB returns results sorted by ascending distance
     top_indices = ordered_indices[:TOP_K]
 
+    raw_docs, raw_metas = _select_passages(
+        question, embedding, collection, top_indices, list(raw_docs), list(raw_metas))
+
     # Normalise distances within the selected set
     selected_dists = [raw_dists[i] for i in top_indices]
     min_d = min(selected_dists) if selected_dists else 0.0
@@ -154,6 +158,49 @@ def _retrieve(question: str) -> tuple[str, list[dict], dict[str, dict], list[str
 
     context = "\n\n---\n\n".join(context_parts)
     return context, sources, citations, chunk_texts
+
+
+def _select_passages(question, embedding, collection, top_indices, docs, metas):
+    """Choose which passage represents each retrieved page.
+
+    Pages are ranked by their best-matching chunk, and one chunk per page is
+    passed to the model.  When the question contains a distinctive term
+    (e.g. a parameter name such as "eA") that the page contains but its
+    best-matching chunk does not, the page is represented instead by its
+    most similar chunk that does contain the term.  The set and order of
+    retrieved pages are unchanged; only the passage shown for a page can be.
+    """
+    try:
+        vocab = _get_vocabulary()
+    except Exception:
+        return docs, metas
+    terms = _query.rare_terms(question, vocab)
+    pattern = _query.term_pattern(terms)
+    if pattern is None:
+        return docs, metas
+
+    import numpy as np
+    q = np.asarray(embedding, dtype=float)
+    q = q / (np.linalg.norm(q) or 1.0)
+    for idx in top_indices:
+        if pattern.search(docs[idx]):
+            continue
+        url = metas[idx].get("url", "")
+        page = collection.get(where={"url": url},
+                              include=["documents", "metadatas", "embeddings"])
+        best = None
+        for doc, meta, emb in zip(page["documents"], page["metadatas"], page["embeddings"]):
+            found = {m.lower() for m in pattern.findall(doc)}
+            if not found:
+                continue
+            e = np.asarray(emb, dtype=float)
+            sim = float(e @ q) / (np.linalg.norm(e) or 1.0)
+            key = (len(found), sim)
+            if best is None or key > best[0]:
+                best = (key, doc, meta)
+        if best is not None:
+            docs[idx], metas[idx] = best[1], best[2]
+    return docs, metas
 
 
 def _build_messages(question: str, context: str, history: list[dict]) -> list[dict]:
@@ -207,7 +254,13 @@ def _answer_anthropic(messages: list[dict], system: str = SYSTEM_PROMPT,
 @lru_cache(maxsize=1)
 def _get_llama(model_path: str, n_ctx: int):
     from llama_cpp import Llama
-    return Llama(model_path=model_path, n_ctx=n_ctx, verbose=False)
+    # Offload all layers to the GPU when llama-cpp was built with GPU support
+    # (Metal on Apple silicon, CUDA, ...); builds without it ignore this and
+    # run on the CPU.  On an M1 Max this cut a typical answer from ~27 s to
+    # ~6 s.  Set LLAMA_CPP_N_GPU_LAYERS=0 to force CPU-only inference.
+    n_gpu_layers = int(os.environ.get("LLAMA_CPP_N_GPU_LAYERS", "-1"))
+    return Llama(model_path=model_path, n_ctx=n_ctx,
+                 n_gpu_layers=n_gpu_layers, verbose=False)
 
 
 def _answer_llama_cpp(messages: list[dict], system: str = SYSTEM_PROMPT,
@@ -337,6 +390,9 @@ def answer_question(question: str, history: list[dict]) -> dict:
 
     answer = _call_backend(backend, messages)
 
+    # Small models sometimes copy a placeholder such as "[N]" instead of a
+    # number; drop it so the injector below can attach a real citation.
+    answer = re.sub(r"\s?\[[Nn]\]", "", answer)
     answer = _normalize_step_markers(answer)
     answer = _inject_citations(answer, chunk_texts)
     answer, citations = _renumber_by_appearance(answer, citations)

@@ -177,3 +177,56 @@ def test_vocabulary_is_cached_and_rebuilt_when_index_changes(tmp_path):
     coll.docs.append("delta")                               # index changed
     v3 = _query.load_or_build_vocabulary(coll, tmp_path)
     assert v3["delta"] == 1 and coll.get_calls > calls
+
+
+# ── Rare terms and passage selection ─────────────────────────────────────────
+
+def test_rare_terms_picks_distinctive_words_only():
+    vocab = Counter({"ea": 8, "parameter": 5000, "does": 900, "what": 3000,
+                     "apply": 20, "transparency": 12, "versus": 15})
+    assert _query.rare_terms("What does the parameter ea do?", vocab) == ["ea"]
+    # common English words never count, however rare in the documentation
+    assert _query.rare_terms("apply transparency versus", vocab) == ["transparency"]
+    # words absent from the documentation are not used either
+    assert _query.rare_terms("What is zzyzx?", vocab) == []
+
+
+def test_term_pattern_matches_whole_words_case_insensitively():
+    pat = _query.term_pattern(["ea"])
+    assert pat.search("an extra term, eA (epsilon_A)")
+    assert not pat.search("peak area and Gaussian width")
+    assert not pat.search("each entry")
+
+
+class PageCollection:
+    """Minimal stand-in for a ChromaDB collection holding one page."""
+    def __init__(self, chunks):
+        self.chunks = chunks          # list of (doc, meta, embedding)
+
+    def get(self, where, include):
+        rows = [c for c in self.chunks if c[1]["url"] == where["url"]]
+        return {"documents": [r[0] for r in rows], "metadatas": [r[1] for r in rows],
+                "embeddings": [r[2] for r in rows]}
+
+
+def test_select_passages_swaps_in_chunk_with_the_term(monkeypatch):
+    from gsas_query import rag
+    monkeypatch.setattr(rag, "_get_vocabulary", lambda: Counter({"ea": 8, "parameter": 5000}))
+    url = "https://example.org/params.html"
+    intro = ("Parameters in GSAS-II contain values ...", {"url": url, "section": "Intro"}, [1.0, 0.0])
+    row = ("eA  Cubic mustrain value", {"url": url, "section": "Table"}, [0.6, 0.8])
+    other = ("Something else entirely", {"url": "https://example.org/x", "section": "X"}, [0.9, 0.1])
+    coll = PageCollection([intro, row, other])
+    docs, metas = rag._select_passages(
+        "What does the parameter ea do?", [1.0, 0.0], coll, [0, 1],
+        [intro[0], other[0]], [intro[1], other[1]])
+    assert docs[0] == row[0] and metas[0]["section"] == "Table"
+    assert docs[1] == other[0]        # page without the term is untouched
+
+
+def test_select_passages_leaves_results_alone_without_rare_terms(monkeypatch):
+    from gsas_query import rag
+    monkeypatch.setattr(rag, "_get_vocabulary", lambda: Counter({"parameter": 5000}))
+    docs, metas = rag._select_passages("What is a parameter?", [1.0, 0.0], None, [0],
+                                       ["a doc"], [{"url": "u"}])
+    assert docs == ["a doc"]
