@@ -21,7 +21,8 @@ on:
 jobs:
   ingest:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    # A full rebuild embeds ~6,000 chunks on CPU; allow ample time.
+    timeout-minutes: 180
     permissions:
       #contents: read
       contents: write   # changed: needed to create/update release/tag
@@ -56,7 +57,10 @@ jobs:
       - name: Build ChromaDB index (HTML only, contents by options)
         env:
           TOKENIZERS_PARALLELISM: "false"
-          OMP_NUM_THREADS: "1"
+          # Use all cores of the hosted runner for embedding.  (With one
+          # thread a full rebuild took longer than the job's time limit.)
+          OMP_NUM_THREADS: "4"
+          PYTHONUNBUFFERED: "1"
           GSAS_QUERY_DATA_DIR: ${{ github.workspace }}/ci_data
         run: |
           cmd="python ingest.py --html-only"
