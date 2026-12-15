@@ -213,8 +213,8 @@ window rather than opening a duplicate.
 ### Web UI
 
 ```bash
-gsas2-query-web                          # serves on 0.0.0.0:8000
-HOST=127.0.0.1 PORT=8765 gsas2-query-web
+gsas2-query-web                          # serves on 127.0.0.1:8000 (this machine only)
+HOST=0.0.0.0 PORT=8765 gsas2-query-web   # serve other users on the network
 ```
 
 Then open `http://localhost:8000` in a browser. The web UI shows inline citations
@@ -344,8 +344,10 @@ curl -X POST http://localhost:8000/ingest -H "X-Admin-Key: your-key"
   Do not use it in air-gapped or data-sensitive environments.
 - The web server applies per-IP rate limiting (default 30 req/min, configurable
   via `RATE_LIMIT_RPM` in `.env`).
-- The `/ingest` endpoint is protected by `X-Admin-Key`; leave `ADMIN_KEY` blank
-  to disable remote re-indexing.
+- The web server listens on 127.0.0.1 by default, so it is reachable only from
+  the local machine; set `HOST` explicitly to serve other users.
+- The `/ingest` endpoint is disabled unless `ADMIN_KEY` is set; requests must
+  then send the same key in an `X-Admin-Key` header.
 
 ---
 
