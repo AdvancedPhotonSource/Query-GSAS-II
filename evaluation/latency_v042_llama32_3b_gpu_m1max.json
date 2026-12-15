@@ -1,0 +1,48 @@
+{
+  "model": "Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+  "device": "GPU (all layers)",
+  "machine": "arm64",
+  "processor": "Apple M1 Max",
+  "max_tokens": 800,
+  "first_query_s": 5.2,
+  "later_queries_median_s": 7.3,
+  "later_queries_range_s": [
+    4.9,
+    13.6
+  ],
+  "first_query_first_text_s": 2.8,
+  "later_queries_first_text_median_s": 1.9,
+  "questions": [
+    "How do you set a value of fprime for an atom?",
+    "How do I set up a sequential refinement?",
+    "How do I refine the background with a Chebyshev polynomial?",
+    "What does Mustrain describe and how do I refine it?",
+    "How do I export a CIF file after a Rietveld refinement?",
+    "How do I calibrate an area detector with a LaB6 standard?"
+  ],
+  "vocabulary_s": 0.06310345802921802,
+  "times_s": [
+    5.201573416998144,
+    13.568148125021253,
+    7.409933874965645,
+    7.326329540985171,
+    6.588499833014794,
+    4.893797207972966
+  ],
+  "first_text_s": [
+    2.8029771670117043,
+    1.7337729160208255,
+    2.2833089170162566,
+    2.2146131659974344,
+    1.9381114999996498,
+    1.2605377919971943
+  ],
+  "answer_words": [
+    161,
+    751,
+    270,
+    267,
+    252,
+    198
+  ]
+}

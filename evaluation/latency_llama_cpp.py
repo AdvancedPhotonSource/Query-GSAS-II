@@ -11,7 +11,9 @@ answer_question() code path (retrieval, generation, citation processing).
         python evaluation/latency_llama_cpp.py [--gpu] [--out results.json]
 
 --gpu offloads all layers to the GPU (Metal on Apple silicon); without it
-the run matches GSAS-II's default, which runs on the CPU only.
+the model runs on the CPU only (LLAMA_CPP_N_GPU_LAYERS=0).  Other settings
+are the package defaults.  Answers are streamed, so the time until the
+first text appears is recorded as well as the total time.
 """
 import argparse
 import json
@@ -37,25 +39,28 @@ QUESTIONS = [
 
 def run(gpu: bool) -> dict:
     os.environ["LLM_BACKEND"] = "llama_cpp"
+    os.environ["LLAMA_CPP_N_GPU_LAYERS"] = "-1" if gpu else "0"
     from gsas_query import rag
 
-    if gpu:
-        from functools import lru_cache
+    # Building the spelling vocabulary is a one-time step for a new index
+    # (the result is cached beside it); time it separately.
+    t0 = time.perf_counter()
+    rag._get_vocabulary()
+    vocab_s = time.perf_counter() - t0
 
-        @lru_cache(maxsize=1)
-        def _get_llama_gpu(model_path, n_ctx):
-            from llama_cpp import Llama
-            return Llama(model_path=model_path, n_ctx=n_ctx, n_gpu_layers=-1, verbose=False)
-        rag._get_llama = _get_llama_gpu
-
-    times, lengths = [], []
+    times, first, lengths = [], [], []
     for q in QUESTIONS:
+        t_first = []
         t0 = time.perf_counter()
-        result = rag.answer_question(q, [])
+        result = rag.answer_question(
+            q, [], on_token=lambda piece: t_first or t_first.append(time.perf_counter()))
         times.append(time.perf_counter() - t0)
+        first.append(t_first[0] - t0 if t_first else None)
         lengths.append(len(result["answer"].split()))
-        print(f"  {times[-1]:6.1f} s  {lengths[-1]:4d} words  {q}", flush=True)
-    return {"times_s": times, "answer_words": lengths}
+        print(f"  first text {first[-1]:5.1f} s  total {times[-1]:6.1f} s  "
+              f"{lengths[-1]:4d} words  {q}", flush=True)
+    return {"vocabulary_s": vocab_s, "times_s": times, "first_text_s": first,
+            "answer_words": lengths}
 
 
 def main():
@@ -77,10 +82,10 @@ def main():
     for line in lines[:-1]:
         print(line)
     data = json.loads(lines[-1])
-    t = data["times_s"]
+    t, f = data["times_s"], data["first_text_s"]
     summary = {
         "model": os.path.basename(os.environ.get("LLAMA_CPP_MODEL", "")),
-        "device": "GPU (all layers)" if args.gpu else "CPU only (GSAS-II default)",
+        "device": "GPU (all layers)" if args.gpu else "CPU only",
         "machine": platform.machine(),
         "processor": subprocess.run(["sysctl", "-n", "machdep.cpu.brand_string"],
                                     capture_output=True, text=True).stdout.strip()
@@ -89,10 +94,12 @@ def main():
         "first_query_s": round(t[0], 1),
         "later_queries_median_s": round(statistics.median(t[1:]), 1),
         "later_queries_range_s": [round(min(t[1:]), 1), round(max(t[1:]), 1)],
+        "first_query_first_text_s": round(f[0], 1),
+        "later_queries_first_text_median_s": round(statistics.median(f[1:]), 1),
         "questions": QUESTIONS,
         **data,
     }
-    print(json.dumps({k: v for k, v in summary.items() if k not in ("questions", "times_s", "answer_words")}, indent=2))
+    print(json.dumps({k: v for k, v in summary.items() if k not in ("questions", "times_s", "first_text_s", "answer_words")}, indent=2))
     if args.out:
         Path(args.out).write_text(json.dumps(summary, indent=2))
 
