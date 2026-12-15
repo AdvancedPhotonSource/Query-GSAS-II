@@ -249,6 +249,33 @@ gsas2-query --backend llama_cpp --model /path/to/model.gguf "How do I refine a s
 
 ---
 
+## Query spelling and notation
+
+Before retrieval, each question is checked in two ways:
+
+- **Spelling.** A word that never occurs in the indexed documentation but is
+  within one or two letters of a word that does is corrected
+  (`equivelance` → `equivalence`). The vocabulary comes from the
+  documentation itself, so GSAS-II terms such as `Mustrain` or `Uiso` are
+  never "corrected", and API names and acronyms are left alone.
+- **Notation.** Notation the documentation writes differently, such as
+  `f'`, `f''`, `fprime`, `U(iso)` or `Biso`, is also searched for in the
+  documentation's own wording (for `f'`: anomalous dispersion, resonant
+  scattering factor, real component of the form factor).
+
+Any change is shown in italics at the top of the answer. The vocabulary is
+built on the first query (under a second) and cached as
+`query_vocabulary.json` beside the index.
+
+Optionally, set `GSAS_QUERY_REWRITE=1` to have the language model also
+rewrite each question as a documentation search query. The rewrite is added
+to the search alongside the question, not substituted for it, so a poor
+rewrite cannot drop the user's own wording. It costs one extra model call
+per question, so it is off by default and best used with a fast backend
+(Ollama on a GPU, or Anthropic).
+
+---
+
 ## Inline citations
 
 When using Ollama, llama_cpp, or Anthropic backends, answers contain `[N]` markers inline.

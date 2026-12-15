@@ -21,6 +21,7 @@ import chromadb
 
 from ._embed import get_embedding_function
 from ._paths import get_chroma_path
+from . import _query
 
 COLLECTION_NAME = "gsasii_docs"
 TOP_K = 6
@@ -68,6 +69,15 @@ def _get_collection() -> chromadb.Collection:
             )
 
     return collection
+
+
+@lru_cache(maxsize=1)
+def _get_vocabulary():
+    """Vocabulary of the indexed documentation, for query spelling correction."""
+    collection = _get_collection()
+    if collection.count() == 0:
+        return None
+    return _query.load_or_build_vocabulary(collection, get_chroma_path())
 
 
 def _retrieve(question: str) -> tuple[str, list[dict], dict[str, dict], list[str]]:
@@ -181,13 +191,14 @@ def _effective_backend() -> str:
     return "ollama"
 
 
-def _answer_anthropic(messages: list[dict]) -> str:
+def _answer_anthropic(messages: list[dict], system: str = SYSTEM_PROMPT,
+                      max_tokens: int = 1500) -> str:
     import anthropic
     client = anthropic.Anthropic(api_key=os.environ["ANTHROPIC_API_KEY"])
     response = client.messages.create(
         model=os.environ.get("ANTHROPIC_MODEL", "claude-sonnet-4-6"),
-        max_tokens=1500,
-        system=SYSTEM_PROMPT,
+        max_tokens=max_tokens,
+        system=system,
         messages=messages,
     )
     return response.content[0].text
@@ -199,7 +210,8 @@ def _get_llama(model_path: str, n_ctx: int):
     return Llama(model_path=model_path, n_ctx=n_ctx, verbose=False)
 
 
-def _answer_llama_cpp(messages: list[dict]) -> str:
+def _answer_llama_cpp(messages: list[dict], system: str = SYSTEM_PROMPT,
+                      max_tokens: int | None = None) -> str:
     model_path = os.environ.get("LLAMA_CPP_MODEL", "").strip()
     if not model_path:
         raise RuntimeError(
@@ -209,9 +221,10 @@ def _answer_llama_cpp(messages: list[dict]) -> str:
         )
     n_ctx = int(os.environ.get("LLAMA_CPP_N_CTX", "4096"))
     # Cap at 800 tokens for small models to prevent repetition loops.
-    max_tokens = int(os.environ.get("LLAMA_CPP_MAX_TOKENS", "800"))
+    if max_tokens is None:
+        max_tokens = int(os.environ.get("LLAMA_CPP_MAX_TOKENS", "800"))
     llm = _get_llama(model_path, n_ctx)
-    full_messages = [{"role": "system", "content": SYSTEM_PROMPT}] + messages
+    full_messages = [{"role": "system", "content": system}] + messages
     response = llm.create_chat_completion(messages=full_messages, max_tokens=max_tokens)
     return response["choices"][0]["message"]["content"]
 
@@ -253,16 +266,20 @@ def _choose_ollama_model() -> str:
     return models[0]
 
 
-def _answer_ollama(messages: list[dict]) -> str:
+def _answer_ollama(messages: list[dict], system: str = SYSTEM_PROMPT,
+                   max_tokens: int | None = None) -> str:
     import httpx
     ollama_url = _ollama_url()
     ollama_model = _choose_ollama_model()
 
-    full_messages = [{"role": "system", "content": SYSTEM_PROMPT}] + messages
+    full_messages = [{"role": "system", "content": system}] + messages
+    payload = {"model": ollama_model, "messages": full_messages, "stream": False}
+    if max_tokens is not None:
+        payload["options"] = {"num_predict": max_tokens}
     try:
         resp = httpx.post(
             f"{ollama_url}/api/chat",
-            json={"model": ollama_model, "messages": full_messages, "stream": False},
+            json=payload,
             timeout=120,
         )
         resp.raise_for_status()
@@ -281,7 +298,21 @@ def answer_question(question: str, history: list[dict]) -> dict:
     if not question.strip():
         return {"answer": "Please enter a question.", "sources": [], "citations": {}, "backend": ""}
 
-    context, sources, citations, chunk_texts = _retrieve(question)
+    backend = _effective_backend()
+    rewriter = None
+    if _query.rewrite_enabled() and backend != "retrieval":
+        rewriter = lambda q: _call_backend(
+            backend, [{"role": "user", "content": q}],
+            system=_query.REWRITE_SYSTEM_PROMPT, max_tokens=80)
+    try:
+        vocab = _get_vocabulary()
+    except Exception:
+        vocab = None   # correction is best-effort; never block the query
+    prepared = _query.prepare_query(question, vocab, rewriter)
+    question = prepared.question
+    notes = prepared.notes()
+
+    context, sources, citations, chunk_texts = _retrieve(prepared.search_text)
 
     if not context:
         return {
@@ -294,28 +325,38 @@ def answer_question(question: str, history: list[dict]) -> dict:
             "backend": "",
         }
 
-    backend = _effective_backend()
-
     if backend == "retrieval":
         answer = (
             "Most relevant sections (no LLM synthesis — install llama-cpp-python, "
             "Ollama, or set LLM_BACKEND=anthropic for generated answers):\n\n" + context
         )
-        return {"answer": answer, "sources": sources, "citations": citations, "backend": backend}
+        return {"answer": _with_notes(answer, notes), "sources": sources,
+                "citations": citations, "backend": backend, "query_notes": notes}
 
     messages = _build_messages(question, context, history)
 
-    if backend == "llama_cpp":
-        answer = _answer_llama_cpp(messages)
-    elif backend == "ollama":
-        answer = _answer_ollama(messages)
-    else:
-        answer = _answer_anthropic(messages)
+    answer = _call_backend(backend, messages)
 
     answer = _normalize_step_markers(answer)
     answer = _inject_citations(answer, chunk_texts)
     answer, citations = _renumber_by_appearance(answer, citations)
-    return {"answer": answer, "sources": sources, "citations": citations, "backend": backend}
+    return {"answer": _with_notes(answer, notes), "sources": sources,
+            "citations": citations, "backend": backend, "query_notes": notes}
+
+
+def _call_backend(backend: str, messages: list[dict], **kwargs) -> str:
+    if backend == "llama_cpp":
+        return _answer_llama_cpp(messages, **kwargs)
+    if backend == "ollama":
+        return _answer_ollama(messages, **kwargs)
+    return _answer_anthropic(messages, **kwargs)
+
+
+def _with_notes(answer: str, notes: list[str]) -> str:
+    """Prefix the answer with what was changed in the query, if anything."""
+    if not notes:
+        return answer
+    return "\n".join(f"*{n}*" for n in notes) + "\n\n" + answer
 
 
 def _normalize_step_markers(answer: str) -> str:
