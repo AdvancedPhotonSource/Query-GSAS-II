@@ -432,6 +432,14 @@ def answer_question(question: str, history: list[dict], on_token=None) -> dict:
         return {"answer": _with_notes(answer, notes), "sources": sources,
                 "citations": citations, "backend": backend, "query_notes": notes}
 
+    # Give the model rare terms as the documentation writes them ("eA",
+    # not "ea"); retrieval ignores case, but a small model may not.
+    question, case_changes = _query.match_documentation_case(
+        question, _query.rare_terms(question, vocab), chunk_texts)
+    if case_changes:
+        notes = notes + ["Read " + ", ".join(f"“{a}” as the documentation's “{b}”"
+                                             for a, b in case_changes) + "."]
+
     messages = _build_messages(question, context, history)
 
     answer = _call_backend(backend, messages, on_token=on_token)

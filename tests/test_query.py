@@ -230,3 +230,30 @@ def test_select_passages_leaves_results_alone_without_rare_terms(monkeypatch):
     docs, metas = rag._select_passages("What is a parameter?", [1.0, 0.0], None, [0],
                                        ["a doc"], [{"url": "u"}])
     assert docs == ["a doc"]
+
+
+# ── Documentation case for rare terms ────────────────────────────────────────
+
+def test_rare_term_takes_the_documentation_case():
+    q, changes = _query.match_documentation_case(
+        "What does the parameter ea do?", ["ea"],
+        ["... mx for LGmix. eA eA Cubic mustrain value. Ep Primary extinction."])
+    assert q == "What does the parameter eA do?"
+    assert changes == [("ea", "eA")]
+
+
+def test_case_is_kept_when_it_already_matches_or_is_ambiguous():
+    assert _query.match_documentation_case(
+        "What is eA?", ["ea"], ["eA Cubic mustrain value."])[1] == []
+    # passages disagree: leave the question alone
+    assert _query.match_documentation_case(
+        "What is ea?", ["ea"], ["eA strain", "EA other", "Ea third"])[1] == []
+    # term absent from the passages
+    assert _query.match_documentation_case(
+        "What is ea?", ["ea"], ["nothing relevant"])[1] == []
+
+
+def test_whole_words_only():
+    q, _ = _query.match_documentation_case(
+        "Is ea the same as area?", ["ea"], ["eA Cubic mustrain value."])
+    assert q == "Is eA the same as area?"

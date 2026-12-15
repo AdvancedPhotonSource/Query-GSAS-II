@@ -212,6 +212,33 @@ def term_pattern(terms: list[str]) -> re.Pattern | None:
                       + r")(?![A-Za-z0-9_])", re.IGNORECASE)
 
 
+def match_documentation_case(question: str, terms: list[str],
+                             passages: list[str]) -> tuple[str, list[tuple[str, str]]]:
+    """Write rare terms in the question as the retrieved passages write them.
+
+    Retrieval ignores case, but a small language model may not: asked about
+    "ea", Llama 3.2 3B did not connect it with "eA  Cubic mustrain value" in
+    the passage it was given, and answered "eA" correctly.  For each rare
+    term whose passages use a single spelling that differs from the
+    question's only in case, that spelling is put into the question given to
+    the model.  Returns (question, [(typed, documentation_form), ...]).
+    """
+    changes = []
+    for term in terms:
+        pat = term_pattern([term])
+        forms = Counter(m.group(1) for p in passages for m in pat.finditer(p))
+        if not forms:
+            continue
+        doc_form, n = forms.most_common(1)[0]
+        if len(forms) > 1 and n < 2 * sum(forms.values()) / 3:
+            continue                      # no clear documentation spelling
+        typed = {m.group(1) for m in pat.finditer(question)}
+        if typed and doc_form not in typed:
+            question = pat.sub(doc_form, question)
+            changes.append((sorted(typed)[0], doc_form))
+    return question, changes
+
+
 # ── Notation expansion ───────────────────────────────────────────────────────
 
 # Each entry: (pattern matched against the question, label shown to the
