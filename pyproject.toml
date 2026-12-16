@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "gsas2-query"
-version = "0.4.3"
+version = "0.4.4"
 description = "Query-GSAS-II Documentation Assistant — semantic search and AI answers over GSAS-II tutorials and help pages"
 readme = "README.md"
 license = { text = "MIT" }
