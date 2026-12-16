@@ -50,3 +50,11 @@ def test_server_binds_to_localhost_by_default(monkeypatch):
     monkeypatch.setenv("HOST", "0.0.0.0")
     _web.main()
     assert seen["host"] == "0.0.0.0"
+
+
+def test_version_string_matches_pyproject():
+    import re
+    from pathlib import Path
+    import gsas_query
+    text = (Path(__file__).parent.parent / "pyproject.toml").read_text()
+    assert gsas_query.__version__ == re.search(r'^version = "([^"]+)"', text, re.M).group(1)
