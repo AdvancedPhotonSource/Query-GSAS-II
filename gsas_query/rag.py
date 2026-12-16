@@ -181,8 +181,8 @@ def _add_same_page_passages(top_indices, docs, metas):
     url = metas[i].get("url", "")
     for j in range(min(TOP_K, len(docs))):
         if j != i and metas[j].get("url", "") == url and docs[j] != docs[i]:
-            section = metas[j].get("section", "")
-            docs[i] = f"{docs[i]}\n\n[Same page, section: {section}]\n{docs[j]}"
+            # No label: a 3B model read "section: Actions:" as a window name.
+            docs[i] = f"{docs[i]}\n\n{docs[j]}"
             break
     return docs
 

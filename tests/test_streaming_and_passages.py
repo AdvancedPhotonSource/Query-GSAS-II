@@ -161,6 +161,6 @@ def test_same_page_passage_added_without_changing_pages():
              {"url": "bkg", "section": "Menu"}]
     top = [0, 1, 3, 4, 5]
     out = _add_same_page_passages(top, docs, metas)
-    assert "[Same page, section: Actions:]\nbkg: actions, enter R" in out[0]
+    assert out[0] == "bkg: debye equation\n\nbkg: actions, enter R"
     assert "bkg: menu" not in out[0]          # ranked below TOP_K, one per page
     assert out[1:] == docs[1:]                # other pages untouched
