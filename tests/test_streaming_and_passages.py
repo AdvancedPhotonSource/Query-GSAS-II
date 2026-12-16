@@ -149,3 +149,18 @@ def test_flash_attention_option(monkeypatch, with_flash, env, expected):
     rag._get_llama("/x.gguf", 512)
     rag._get_llama.cache_clear()
     assert calls["flash_attn"] is expected
+
+
+def test_same_page_passage_added_without_changing_pages():
+    from gsas_query.rag import _add_same_page_passages
+    docs = ["bkg: debye equation", "book: debye", "bkg: actions, enter R",
+            "tutorial", "other", "more", "bkg: menu"]
+    metas = [{"url": "bkg", "section": "Debye"}, {"url": "book", "section": "11.1.2"},
+             {"url": "bkg", "section": "Actions:"}, {"url": "tut", "section": "s"},
+             {"url": "o", "section": "s"}, {"url": "m", "section": "s"},
+             {"url": "bkg", "section": "Menu"}]
+    top = [0, 1, 3, 4, 5]
+    out = _add_same_page_passages(top, docs, metas)
+    assert "[Same page, section: Actions:]\nbkg: actions, enter R" in out[0]
+    assert "bkg: menu" not in out[0]          # ranked below TOP_K, one per page
+    assert out[1:] == docs[1:]                # other pages untouched
