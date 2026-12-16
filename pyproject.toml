@@ -24,7 +24,7 @@ classifiers = [
 ]
 dependencies = [
     "chromadb>=0.5.0",
-    "tokenizers>=0.15.0",
+    "tokenizers>=0.15.0,<1.0",  # 1.0 removed enable_padding and encode_batch
     "beautifulsoup4>=4.12.0",
     "requests>=2.31.0",
     "pypdf>=4.0.0",
