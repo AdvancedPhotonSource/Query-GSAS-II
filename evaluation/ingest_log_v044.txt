@@ -1,0 +1,1048 @@
+Loading embedding model...
+Downloading nomic-ai/nomic-embed-text-v1.5 ONNX model (~110 MB, one-time download)...
+  model.onnx ... done
+  tokenizer.json ... done
+ChromaDB path: ~/.GSASII/query_gsas2_v044/chroma_db
+Fetching tutorial list from GSAS-II repository…
+  65 tutorials found.
+  Adding Programmers' manual (24 HTML pages)
+Last Powder Diff. Cryst. Book Chapter is 30 (https://briantoby.github.io/PowderCrystallography/HTML-templatech30.html)
+Last Powder Diff. Cryst. Book Section is 158  (https://briantoby.github.io/PowderCrystallography/HTML-templatese158.html)
+
+=== Ingesting HTML pages ===
+
+*** processing GSAS-II Home pages
+  Fetching: GSAS-II Home (W)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/index.html)
+    -> 13 chunks stored
+  Fetching: About GSAS-II (W)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/AboutGSASII.html)
+    -> 6 chunks stored
+  Fetching: Documentation Overview (W)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/documentation.html)
+    -> 9 chunks stored
+  Fetching: Tutorials Index (W)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/tutorials.html)
+    -> 59 chunks stored
+  Fetching: Help Overview (W)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help.html)
+    -> 7 chunks stored
+  Fetching: Miscellaneous Notes (W)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/misc.html)
+    -> 5 chunks stored
+  Fetching: Installation Overview (W)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/install.html)
+    -> 19 chunks stored
+  Fetching: Install with pip (W)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/install-pip.html)
+    -> 16 chunks stored
+  Fetching: Install with pixi (W)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/install_pixi.html)
+    -> 21 chunks stored
+  Fetching: Install GSAS2Full (Mac) (W)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/install-g2f-mac.html)
+    -> 10 chunks stored
+  Fetching: Install GSAS2Full (Linux) (W)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/install-g2f-linux.html)
+    -> 8 chunks stored
+  Fetching: Install GSAS2Full (Windows) (W)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/install-g2f-win.html)
+    -> 11 chunks stored
+  Fetching: Install for Developers (W)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/install_dev.html)
+    -> 30 chunks stored
+  Fetching: Install External Programs (W)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/install-external.html)
+    -> 16 chunks stored
+  Fetching: Install Python Manually (W)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/install-python.html)
+    -> 22 chunks stored
+  Fetching: GSAS-II Options (W)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/options.html)
+    -> 3 chunks stored
+  Fetching: Proxy Configuration (W)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/proxy.html)
+    -> 9 chunks stored
+  Fetching: Developer Notes (W)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/developers.html)
+    -> 15 chunks stored
+  Fetching: Compiling Extensions (W)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/compile.html)
+    -> 28 chunks stored
+  Fetching: Mailing List (W)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/mailinglist.html)
+    -> 5 chunks stored
+  Fetching: Bug Reporting (W)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/bug.html)
+    -> 11 chunks stored
+  Fetching: General Index (W)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/genindex.html)
+    -> 6 chunks stored
+Totals for GSAS-II Home pages: words=22635, chunks=329
+
+*** processing GSAS-II Help pages
+  Fetching: Help: Application Window
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/applicationwindow.html)
+    -> 8 chunks stored
+  Fetching: Help: Main Menu
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/mainmenu.html)
+    -> 65 chunks stored
+  Fetching: Help: Data Tree
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/datatree.html)
+    -> 4 chunks stored
+  Fetching: Help: Common Tree Items
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/commontreeitems.html)
+    -> 70 chunks stored
+  Fetching: Help: Preface
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/preface.html)
+    -> 1 chunks stored
+  Fetching: Help: Others
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/others.html)
+    -> 17 chunks stored
+  Fetching: Help: Powder Diffraction Overview
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/powder.html)
+    -> 28 chunks stored
+  Fetching: Help: Powder Parent
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/powderparent.html)
+    -> 5 chunks stored
+  Fetching: Help: Powder Comments
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/powdercomments.html)
+    -> 1 chunks stored
+  Fetching: Help: Powder Instrument Parameters
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/powderinst.html)
+    -> 9 chunks stored
+  Fetching: Help: Powder Sample Parameters
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/powdersample.html)
+    -> 11 chunks stored
+  Fetching: Help: Powder Limits
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/powderlimits.html)
+    -> 7 chunks stored
+  Fetching: Help: Powder Background
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/powderbkg.html)
+    -> 27 chunks stored
+  Fetching: Help: Powder Peaks
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/powderpeaks.html)
+    -> 18 chunks stored
+  Fetching: Help: Powder Peak Indexing
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/powderindexppeaks.html)
+    -> 4 chunks stored
+  Fetching: Help: Powder Cells
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/powdercells.html)
+    -> 14 chunks stored
+  Fetching: Help: Powder Reflections
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/powderrefs.html)
+    -> 6 chunks stored
+  Fetching: Help: Peak List
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/peaks.html)
+    -> 15 chunks stored
+  Fetching: Help: Sequential Refinement
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/sequential.html)
+    -> 9 chunks stored
+  Fetching: Help: Phase Overview
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/phaseoverview.html)
+    -> 2 chunks stored
+  Fetching: Help: Phase General
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/phasegeneral.html)
+    -> 16 chunks stored
+  Fetching: Help: Phase Atoms
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/phaseatoms.html)
+    -> 20 chunks stored
+  Fetching: Help: Phase Data
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/phasedata.html)
+    -> 23 chunks stored
+  Fetching: Help: Phase Draw Options
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/phasedrawopts.html)
+    -> 3 chunks stored
+  Fetching: Help: Phase Draw Atoms
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/phasedrawatoms.html)
+    -> 15 chunks stored
+  Fetching: Help: Phase Map Peaks
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/phasemappeaks.html)
+    -> 6 chunks stored
+  Fetching: Help: Phase Pawley
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/phasepawley.html)
+    -> 5 chunks stored
+  Fetching: Help: Phase Texture
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/phasetexture.html)
+    -> 14 chunks stored
+  Fetching: Help: Phase Layers (Stacking)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/phaselayers.html)
+    -> 3 chunks stored
+  Fetching: Help: Phase Waves (Modulated)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/phasewave.html)
+    -> 2 chunks stored
+  Fetching: Help: Phase Rigid Bodies
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/phaseRB.html)
+    -> 5 chunks stored
+  Fetching: Help: Phase RMC
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/phaseRMC.html)
+    -> 6 chunks stored
+  Fetching: Help: Phase MCSA
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/phasemcsa.html)
+    -> 2 chunks stored
+  Fetching: Help: Phase ISODISTORT
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/phaseisodistort.html)
+    -> 3 chunks stored
+  Fetching: Help: Phase DYSNOMIA
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/phasedysnomia.html)
+    -> 2 chunks stored
+  Fetching: Help: Single Crystal
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/singlecrystal.html)
+    -> 9 chunks stored
+  Fetching: Help: Image Processing
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/image.html)
+    -> 45 chunks stored
+  Fetching: Help: Small Angle Scattering
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/smallanglescattering.html)
+    -> 16 chunks stored
+  Fetching: Help: Pair Distribution Function
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/pairdistribution.html)
+    -> 10 chunks stored
+  Fetching: Help: Reflectometry
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/reflectometry.html)
+    -> 15 chunks stored
+  Fetching: Help: Cluster Analysis
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/cluster.html)
+    -> 21 chunks stored
+  Fetching: Help: Index
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/help/index.html)
+    -> 4 chunks stored
+Totals for GSAS-II Help pages: words=55390, chunks=566
+
+*** processing GSAS-II tutorials
+  Fetching: Starting GSAS-II (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/StartingGSASII/Starting GSAS.htm)
+    -> 2 chunks stored
+  Fetching: CW Neutron Powder fit for Yttrium-Iron Garnet (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/CWNeutron/Neutron CW Powder Data.htm)
+    -> 14 chunks stored
+  Fetching: Fitting laboratory X-ray powder data for fluoroapatite (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/LabData/Laboratory X.htm)
+    -> 21 chunks stored
+  Fetching: Combined X-ray/CW-neutron refinement of PbSO4 (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/CWCombined/Combined refinement.htm)
+    -> 21 chunks stored
+  Fetching: Combined X-ray/TOF-neutron Rietveld refinement (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/TOF-CW Joint Refinement/TOF combined XN Rietveld refinement in GSAS.htm)
+    -> 17 chunks stored
+  Fetching: Simulating Powder Diffraction with GSAS-II (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/Simulation/SimTutorial.htm)
+    -> 11 chunks stored
+  Fetching: Fitting the Starting Background using Fixed Points (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/BkgFit/FitBkgTut.htm)
+    -> 8 chunks stored
+  Fetching: Using the "Auto Background" feature (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/AutoBkg/AutoBkg.html)
+    -> 10 chunks stored
+  Fetching: Le Bail Intensity Extraction in GSAS-II - Sucrose (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/LeBail/LeBailSucrose.htm)
+    -> 17 chunks stored
+  Fetching: Create a CIF for Publication (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/CIFtutorial/CIFtutorial.html)
+    -> 21 chunks stored
+  Fetching: Create a Publication-Ready Rietveld Plot (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/RietPlot/PublicationPlot.htm)
+    -> 10 chunks stored
+  Fetching: Use of Parameter Limits (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/ParameterLimits/ParameterLimitsUse.html)
+    -> 19 chunks stored
+  Fetching: Rietveld Fitting with Rigid Bodies (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/RigidBody/RigidBodyRef.html)
+    -> 33 chunks stored
+  Fetching: Simple Magnetic Structure Analysis (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/SimpleMagnetic/SimpleMagnetic.htm)
+    -> 47 chunks stored
+  Fetching: Register for access to the Bilbao Crystallographic Server (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/RegisterBilbao/RegisterBilbao.html)
+    -> 8 chunks stored
+  Fetching: Magnetic Structure Analysis-I (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/Magnetic-I/Magnetic Structures-I.htm)
+    -> 25 chunks stored
+  Fetching: Magnetic Structure Analysis-II (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/Magnetic-II/Magnetic-II.htm)
+    -> 21 chunks stored
+  Fetching: Magnetic Structure Analysis-III (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/Magnetic-III/Magnetic-III.htm)
+    -> 17 chunks stored
+  Fetching: Magnetic Structure Analysis-IV (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/Magnetic-IV/Magnetic-IV.htm)
+    -> 15 chunks stored
+  Fetching: Magnetic Structure Analysis-V (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/Magnetic-V/Magnetic-V.htm)
+    -> 29 chunks stored
+  Fetching: k-vector searching in GSAS-II #1 (all-zero vector) (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/k_vec_tutorial/k_vec_tutorial.html)
+    -> 24 chunks stored
+  Fetching: k-vector searching in GSAS-II #2 (non-zero vector) (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/k_vec_tutorial_non_zero/k_vec_tutorial_non_zero.html)
+    -> 14 chunks stored
+  Fetching: Use of  ISODISTORT with a k-vector found by GSAS-II (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/k_vec_isodistort/k_vec_isodistort.html)
+    -> 20 chunks stored
+  Fetching: Sequential refinement of multiple datasets (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/SeqRefine/SequentialTutorial.html)
+    -> 68 chunks stored
+  Fetching: Parametric Fitting and Pseudo Variables for Sequential Fits (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/SeqParametric/ParametricFitting.htm)
+    -> 12 chunks stored
+  Fetching: Sequential fitting of single peaks and strain analysis of result (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/TOF Sequential Single Peak Fit/TOF Sequential Single Peak Fit.htm)
+    -> 11 chunks stored
+  Fetching: Fitting individual peaks & autoindexing (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/FitPeaks/Fit Peaks.htm)
+    -> 29 chunks stored
+  Fetching: Charge Flipping structure solution for jadarite (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/CFjadarite/Charge Flipping in GSAS.htm)
+    -> 18 chunks stored
+  Fetching: Charge Flipping structure solution for sucrose (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/CFsucrose/Charge Flipping - sucrose.htm)
+    -> 25 chunks stored
+  Fetching: Charge Flipping structure solution with Xray single crystal data (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/CFXraySingleCrystal/CFSingleCrystal.htm)
+    -> 22 chunks stored
+  Fetching: Charge flipping with neutron TOF single crystal data (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/TOF Charge Flipping/Charge Flipping with TOF single crystal data in GSASII.htm)
+    -> 16 chunks stored
+  Fetching: Monte-Carlo simulated annealing structure determination (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/MCsimanneal/MCSA in GSAS.htm)
+    -> 21 chunks stored
+  Fetching: Examine Symmetry for a Structure (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/symmetryXform/symmetryXform.html)
+    -> 37 chunks stored
+  Fetching: RMC Modeling with RMCProfile-I (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/RMCProfile-I/RMCProfile-I.htm)
+    -> 28 chunks stored
+  Fetching: RMC Modeling with RMCProfile-II (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/RMCProfile-II/RMCProfile-II.htm)
+    -> 35 chunks stored
+  Fetching: RMC Modeling with RMCProfile-III (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/RMCProfile-III/RMCProfile-III.htm)
+    -> 37 chunks stored
+  Fetching: RMC Modeling with RMCProfile-IV (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/RMCProfile-IV/RMCProfile-IV.htm)
+    -> 37 chunks stored
+  Fetching: Small Box PDF modeling with PDFfit-I (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/PDFfit-I/PDFfit-I.htm)
+    -> 14 chunks stored
+  Fetching: Small Box PDF modeling with PDFfit-II (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/PDFfit-II/PDFfit-II.htm)
+    -> 11 chunks stored
+  Fetching: Sequential PDF fitting with PDFfit-III (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/PDFfit-III/PDFfit-III.htm)
+    -> 15 chunks stored
+  Fetching: Nanoparticle PDF fitting with PDFfit-IV (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/PDFfit-IV/PDFfit-IV.htm)
+    -> 9 chunks stored
+  Fetching: RMC & Rigid Body Modeling with fullrmc-I (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/fullrmc-Ni/fullrmc-Ni.html)
+    -> 14 chunks stored
+  Fetching: RMC & Rigid Body Modeling with fullrmc-II (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/fullrmc-SF6/fullrmc-SF6.html)
+    -> 30 chunks stored
+  Fetching: Stacking fault simulations for diamond (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/StackingFaults-I/Stacking Faults-I.htm)
+    -> 16 chunks stored
+  Fetching: Stacking fault simulations for Keokuk kaolinite (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/StackingFaults-II/Stacking Faults II.htm)
+    -> 10 chunks stored
+  Fetching: Stacking fault simulations for Georgia kaolinite (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/StackingFaults-III/Stacking Faults-III.htm)
+    -> 7 chunks stored
+  Fetching: Create Instrument Parameter File: Determine Starting Profile from a Standard (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/CWInstDemo/FindProfParamCW.html)
+    -> 40 chunks stored
+  Fetching: Determining Profile Parameters with Fundamental Parameters (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/FPAfit/FPAfit.htm)
+    -> 8 chunks stored
+  Fetching: Calibration of a Neutron TOF diffractometer (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/TOF Calibration/Calibration of a TOF powder diffractometer.htm)
+    -> 17 chunks stored
+  Fetching: Calibration of an area detector (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/2DCalibration/Calibration of an area detector in GSAS.htm)
+    -> 19 chunks stored
+  Fetching: Integration of area detector data (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/2DIntegration/Integration of area detector data in GSAS.htm)
+    -> 9 chunks stored
+  Fetching: Strain fitting of 2D data (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/2DStrain/Strain fitting of 2D data in GSAS-II.htm)
+    -> 11 chunks stored
+  Fetching: Texture analysis of 2D data (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/2DTexture/Texture analysis of 2D data in GSAS-II.htm)
+    -> 33 chunks stored
+  Fetching: Area Detector Calibration with Multiple Distances: Determine Wavelength (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/DeterminingWavelength/DeterminingWavelength.html)
+    -> 13 chunks stored
+  Fetching: Area Detector Calibration with Multiple Distances: Calibrate Detector Distances (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/CalibrationTutorial/CalibrationTutorial.html)
+    -> 24 chunks stored
+  Fetching: Small angle x-ray data size distribution (alumina powder) (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/SAsize/Small Angle Size Distribution.htm)
+    -> 11 chunks stored
+  Fetching: Fitting small angle x-ray data (alumina powder) (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/SAfit/Fitting Small Angle Scattering Data.htm)
+    -> 12 chunks stored
+  Fetching: Image Processing of small angle x-ray data (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/SAimages/Small Angle Image Processing.htm)
+    -> 16 chunks stored
+  Fetching: Sequential refinement with small angle scattering data (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/SAseqref/Sequential Refinement of Small Angle Scattering Data.htm)
+    -> 13 chunks stored
+  Fetching: Merohedral twin refinements (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/MerohedralTwins/Merohedral twin refinement in GSAS.htm)
+    -> 23 chunks stored
+  Fetching: Single crystal refinement from TOF data (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/TOF Single Crystal Refinement/TOF single crystal refinement in GSAS.htm)
+    -> 14 chunks stored
+  Fetching: Scripting a GSAS-II Refinement from Python (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/PythonScript/Scripting.htm)
+    -> 91 chunks stored
+  Fetching: Running a GSAS-II Refinement from the Command Line (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/PythonScript/CommandLine.htm)
+    -> 21 chunks stored
+  Fetching: Cluster and Outlier Analysis (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/ClusterAnalysis/Cluster and Outlier Analysis.htm)
+    -> 14 chunks stored
+  Fetching: Changing the GSAS-II Font Size (T)
+	(https://advancedphotonsource.github.io/GSAS-II-tutorials/FontSize/FontSize.html)
+    -> 5 chunks stored
+Totals for GSAS-II tutorials: words=172682, chunks=1340
+
+*** processing GSAS-II programmers' manual
+  Fetching: GSAS-II Packages Overview (M)
+	(https://gsas-ii.readthedocs.io/en/latest/packages.html)
+    -> 47 chunks stored
+  Fetching: GSAS-II Versioning (M)
+	(https://gsas-ii.readthedocs.io/en/latest/versioning.html)
+    -> 12 chunks stored
+  Fetching: Object/Variable Organization (M)
+	(https://gsas-ii.readthedocs.io/en/latest/objvarorg.html)
+    -> 150 chunks stored
+  Fetching: GSASII module (M)
+	(https://gsas-ii.readthedocs.io/en/latest/GSASII.html)
+    -> 3 chunks stored
+  Fetching: GSASIIobj module (M)
+	(https://gsas-ii.readthedocs.io/en/latest/GSASIIobj.html)
+    -> 105 chunks stored
+  Fetching: GSASIIutil module (M)
+	(https://gsas-ii.readthedocs.io/en/latest/GSASIIutil.html)
+    -> 428 chunks stored
+  Fetching: GSASIIGUIr module (M)
+	(https://gsas-ii.readthedocs.io/en/latest/GSASIIGUIr.html)
+    -> 326 chunks stored
+  Fetching: GSASIIGUI module (M)
+	(https://gsas-ii.readthedocs.io/en/latest/GSASIIGUI.html)
+    -> 238 chunks stored
+  Fetching: GSASIIdata module (M)
+	(https://gsas-ii.readthedocs.io/en/latest/GSASIIdata.html)
+    -> 11 chunks stored
+  Fetching: GSASIIstruc module (M)
+	(https://gsas-ii.readthedocs.io/en/latest/GSASIIstruc.html)
+    -> 124 chunks stored
+  Fetching: GSASIImapvars module (M)
+	(https://gsas-ii.readthedocs.io/en/latest/GSASIImapvars.html)
+    -> 113 chunks stored
+  Fetching: GSASIIimage module (M)
+	(https://gsas-ii.readthedocs.io/en/latest/GSASIIimage.html)
+    -> 50 chunks stored
+  Fetching: GSASIImath module (M)
+	(https://gsas-ii.readthedocs.io/en/latest/GSASIImath.html)
+    -> 153 chunks stored
+  Fetching: GSAS-II Index (M)
+	(https://gsas-ii.readthedocs.io/en/latest/GSASIIindex.html)
+    -> 6 chunks stored
+  Fetching: Graphics modules (M)
+	(https://gsas-ii.readthedocs.io/en/latest/graphics.html)
+    -> 75 chunks stored
+  Fetching: GSASIIpwd module (M)
+	(https://gsas-ii.readthedocs.io/en/latest/GSASIIpwd.html)
+    -> 87 chunks stored
+  Fetching: Small Angle Scattering module (M)
+	(https://gsas-ii.readthedocs.io/en/latest/SAS.html)
+    -> 42 chunks stored
+  Fetching: GSASIIscriptable module (M)
+	(https://gsas-ii.readthedocs.io/en/latest/GSASIIscriptable.html)
+    -> 557 chunks stored
+  Fetching: GSASIIscripts module (M)
+	(https://gsas-ii.readthedocs.io/en/latest/GSASIIscripts.html)
+    -> 30 chunks stored
+  Fetching: GSASIIweb module (M)
+	(https://gsas-ii.readthedocs.io/en/latest/GSASIIweb.html)
+    -> 28 chunks stored
+  Fetching: Import modules (M)
+	(https://gsas-ii.readthedocs.io/en/latest/imports.html)
+    -> 110 chunks stored
+  Fetching: Export modules (M)
+	(https://gsas-ii.readthedocs.io/en/latest/exports.html)
+    -> 78 chunks stored
+  Fetching: G2tools module (M)
+	(https://gsas-ii.readthedocs.io/en/latest/G2tools.html)
+    -> 20 chunks stored
+Totals for GSAS-II programmers' manual: words=146760, chunks=2793
+
+*** processing Powder Diff. Cryst. Book book
+  Fetching: Powder Diff. Cryst. Book (Contents)
+	(https://briantoby.github.io/PowderCrystallography/HTML-template.html)
+    -> 5 chunks stored
+  Fetching: Powder Diff. Cryst. Book Chapter 1
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatech1.html)
+    -> 1 chunks stored
+  Fetching: Powder Diff. Cryst. Book Chapter 2
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatech2.html)
+  Fetching: Powder Diff. Cryst. Book Chapter 3
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatech3.html)
+  Fetching: Powder Diff. Cryst. Book Chapter 4
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatech4.html)
+  Fetching: Powder Diff. Cryst. Book Chapter 5
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatech5.html)
+    -> 1 chunks stored
+  Fetching: Powder Diff. Cryst. Book Chapter 6
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatech6.html)
+    -> 5 chunks stored
+  Fetching: Powder Diff. Cryst. Book Chapter 7
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatech7.html)
+    -> 1 chunks stored
+  Fetching: Powder Diff. Cryst. Book Chapter 8
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatech8.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Chapter 9
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatech9.html)
+  Fetching: Powder Diff. Cryst. Book Chapter 10
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatech10.html)
+    -> 1 chunks stored
+  Fetching: Powder Diff. Cryst. Book Chapter 11
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatech11.html)
+    -> 3 chunks stored
+  Fetching: Powder Diff. Cryst. Book Chapter 12
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatech12.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Chapter 13
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatech13.html)
+    -> 1 chunks stored
+  Fetching: Powder Diff. Cryst. Book Chapter 14
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatech14.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Chapter 15
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatech15.html)
+    -> 1 chunks stored
+  Fetching: Powder Diff. Cryst. Book Chapter 16
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatech16.html)
+    -> 3 chunks stored
+  Fetching: Powder Diff. Cryst. Book Chapter 17
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatech17.html)
+    -> 1 chunks stored
+  Fetching: Powder Diff. Cryst. Book Chapter 18
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatech18.html)
+    -> 3 chunks stored
+  Fetching: Powder Diff. Cryst. Book Chapter 19
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatech19.html)
+    -> 5 chunks stored
+  Fetching: Powder Diff. Cryst. Book Chapter 20
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatech20.html)
+  Fetching: Powder Diff. Cryst. Book Chapter 21
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatech21.html)
+    -> 1 chunks stored
+  Fetching: Powder Diff. Cryst. Book Chapter 22
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatech22.html)
+    -> 4 chunks stored
+  Fetching: Powder Diff. Cryst. Book Chapter 23
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatech23.html)
+  Fetching: Powder Diff. Cryst. Book Chapter 24
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatech24.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Chapter 25
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatech25.html)
+    -> 5 chunks stored
+  Fetching: Powder Diff. Cryst. Book Chapter 26
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatech26.html)
+    -> 7 chunks stored
+  Fetching: Powder Diff. Cryst. Book Chapter 27
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatech27.html)
+    -> 3 chunks stored
+  Fetching: Powder Diff. Cryst. Book Chapter 28
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatech28.html)
+    -> 1 chunks stored
+  Fetching: Powder Diff. Cryst. Book Chapter 29
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatech29.html)
+    -> 3 chunks stored
+  Fetching: Powder Diff. Cryst. Book Chapter 30
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatech30.html)
+    -> 4 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 1
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese1.html)
+    -> 6 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 2
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese2.html)
+    -> 3 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 3
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese3.html)
+    -> 4 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 4
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese4.html)
+    -> 3 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 5
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese5.html)
+    -> 3 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 6
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese6.html)
+    -> 6 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 7
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese7.html)
+    -> 13 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 8
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese8.html)
+    -> 5 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 9
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese9.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 10
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese10.html)
+    -> 4 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 11
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese11.html)
+    -> 1 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 12
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese12.html)
+    -> 4 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 13
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese13.html)
+    -> 8 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 14
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese14.html)
+    -> 4 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 15
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese15.html)
+    -> 3 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 16
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese16.html)
+    -> 12 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 17
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese17.html)
+    -> 5 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 18
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese18.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 19
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese19.html)
+    -> 1 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 20
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese20.html)
+    -> 8 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 21
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese21.html)
+    -> 9 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 22
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese22.html)
+    -> 18 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 23
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese23.html)
+    -> 7 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 24
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese24.html)
+    -> 3 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 25
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese25.html)
+    -> 3 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 26
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese26.html)
+    -> 6 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 27
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese27.html)
+    -> 1 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 28
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese28.html)
+    -> 1 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 29
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese29.html)
+    -> 6 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 30
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese30.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 31
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese31.html)
+    -> 9 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 32
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese32.html)
+    -> 4 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 33
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese33.html)
+    -> 5 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 34
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese34.html)
+    -> 8 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 35
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese35.html)
+    -> 9 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 36
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese36.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 37
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese37.html)
+    -> 5 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 38
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese38.html)
+    -> 4 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 39
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese39.html)
+    -> 4 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 40
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese40.html)
+    -> 7 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 41
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese41.html)
+    -> 3 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 42
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese42.html)
+    -> 1 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 43
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese43.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 44
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese44.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 45
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese45.html)
+    -> 6 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 46
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese46.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 47
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese47.html)
+    -> 3 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 48
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese48.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 49
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese49.html)
+    -> 6 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 50
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese50.html)
+    -> 1 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 51
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese51.html)
+    -> 1 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 52
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese52.html)
+    -> 1 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 53
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese53.html)
+    -> 3 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 54
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese54.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 55
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese55.html)
+    -> 11 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 56
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese56.html)
+    -> 9 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 57
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese57.html)
+    -> 1 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 58
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese58.html)
+    -> 1 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 59
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese59.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 60
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese60.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 61
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese61.html)
+    -> 1 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 62
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese62.html)
+    -> 1 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 63
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese63.html)
+    -> 11 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 64
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese64.html)
+    -> 3 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 65
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese65.html)
+    -> 3 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 66
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese66.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 67
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese67.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 68
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese68.html)
+    -> 5 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 69
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese69.html)
+    -> 3 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 70
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese70.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 71
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese71.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 72
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese72.html)
+    -> 13 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 73
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese73.html)
+    -> 21 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 74
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese74.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 75
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese75.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 76
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese76.html)
+    -> 8 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 77
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese77.html)
+    -> 19 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 78
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese78.html)
+    -> 5 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 79
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese79.html)
+    -> 10 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 80
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese80.html)
+    -> 8 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 81
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese81.html)
+    -> 10 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 82
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese82.html)
+    -> 3 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 83
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese83.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 84
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese84.html)
+    -> 5 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 85
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese85.html)
+    -> 1 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 86
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese86.html)
+    -> 20 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 87
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese87.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 88
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese88.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 89
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese89.html)
+    -> 1 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 90
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese90.html)
+    -> 8 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 91
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese91.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 92
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese92.html)
+    -> 28 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 93
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese93.html)
+    -> 1 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 94
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese94.html)
+    -> 14 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 95
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese95.html)
+    -> 6 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 96
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese96.html)
+    -> 1 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 97
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese97.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 98
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese98.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 99
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese99.html)
+    -> 5 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 100
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese100.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 101
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese101.html)
+    -> 4 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 102
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese102.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 103
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese103.html)
+    -> 12 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 104
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese104.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 105
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese105.html)
+    -> 4 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 106
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese106.html)
+    -> 5 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 107
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese107.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 108
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese108.html)
+    -> 4 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 109
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese109.html)
+    -> 16 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 110
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese110.html)
+    -> 5 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 111
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese111.html)
+    -> 5 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 112
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese112.html)
+    -> 3 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 113
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese113.html)
+    -> 9 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 114
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese114.html)
+    -> 3 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 115
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese115.html)
+    -> 1 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 116
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese116.html)
+    -> 4 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 117
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese117.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 118
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese118.html)
+    -> 1 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 119
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese119.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 120
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese120.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 121
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese121.html)
+    -> 6 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 122
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese122.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 123
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese123.html)
+    -> 7 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 124
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese124.html)
+    -> 3 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 125
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese125.html)
+    -> 3 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 126
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese126.html)
+    -> 10 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 127
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese127.html)
+    -> 3 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 128
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese128.html)
+    -> 4 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 129
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese129.html)
+    -> 4 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 130
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese130.html)
+    -> 3 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 131
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese131.html)
+    -> 1 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 132
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese132.html)
+    -> 1 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 133
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese133.html)
+    -> 3 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 134
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese134.html)
+    -> 1 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 135
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese135.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 136
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese136.html)
+    -> 3 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 137
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese137.html)
+    -> 3 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 138
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese138.html)
+    -> 1 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 139
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese139.html)
+    -> 8 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 140
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese140.html)
+    -> 8 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 141
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese141.html)
+    -> 9 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 142
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese142.html)
+    -> 12 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 143
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese143.html)
+    -> 8 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 144
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese144.html)
+    -> 3 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 145
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese145.html)
+    -> 10 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 146
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese146.html)
+    -> 9 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 147
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese147.html)
+    -> 3 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 148
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese148.html)
+    -> 3 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 149
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese149.html)
+    -> 4 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 150
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese150.html)
+    -> 19 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 151
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese151.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 152
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese152.html)
+    -> 1 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 153
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese153.html)
+    -> 4 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 154
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese154.html)
+    -> 5 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 155
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese155.html)
+    -> 1 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 156
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese156.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 157
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese157.html)
+    -> 2 chunks stored
+  Fetching: Powder Diff. Cryst. Book Section 158
+	(https://briantoby.github.io/PowderCrystallography/HTML-templatese158.html)
+    -> 1 chunks stored
+Totals for Powder Diff. Cryst. Book book: words=121840, chunks=840
+
+Done.
+	Total words processed: 519307
+	Total chunks in collection: 5868
