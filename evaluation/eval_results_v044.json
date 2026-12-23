@@ -58,7 +58,33 @@
       "h3": true,
       "h6": true,
       "rr": 0.5,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/TOF-CW Joint Refinement/TOF combined XN Rietveld refinement in GSAS.htm"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/TOF-CW Joint Refinement/TOF combined XN Rietveld refinement in GSAS.htm",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/TOF-CW Joint Refinement/TOF combined XN Rietveld refinement in GSAS.htm",
+          "section": "Step 2. Import the data and set limits"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/LabData/Laboratory X.htm",
+          "section": "Step 6 2 nd Rietveld refinement"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/tutorials.html",
+          "section": "Rietveld refinement"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese80.html",
+          "section": "14.6 GSAS-II Profile Implementation"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese94.html",
+          "section": "16.1.3 Powder Data"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/RietPlot/PublicationPlot.htm",
+          "section": "Step 1: Read in the project file"
+        }
+      ]
     },
     {
       "id": 2,
@@ -67,7 +93,33 @@
       "h3": true,
       "h6": true,
       "rr": 1.0,
-      "top_url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese59.html"
+      "top_url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese59.html",
+      "retrieved": [
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese59.html",
+          "section": "9.1 Profile R-factors"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese3.html",
+          "section": "1.3 What is Rietveld Analysis?"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/RigidBody/RigidBodyRef.html",
+          "section": "Optional Step 7: Try rigid body TLS motion"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/LeBail/LeBailSucrose.htm",
+          "section": "Background"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese86.html",
+          "section": "14.12 How to Refine Peak Profiles for a Sample"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/RMCProfile-I/RMCProfile-I.htm",
+          "section": "Step 5. Rietveld\r\nrefinement"
+        }
+      ]
     },
     {
       "id": 3,
@@ -76,7 +128,33 @@
       "h3": true,
       "h6": true,
       "rr": 1.0,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/BkgFit/FitBkgTut.htm"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/BkgFit/FitBkgTut.htm",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/BkgFit/FitBkgTut.htm",
+          "section": "Step 6. What to do next"
+        },
+        {
+          "url": "https://gsas-ii.readthedocs.io/en/latest/GSASIIscriptable.html",
+          "section": "18.8.13. Automatic Background \uf0c1"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/AutoBkg/AutoBkg.html",
+          "section": "Create a Background Starting Point with Auto\r\nBackground"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/tutorials.html",
+          "section": "Advanced Rietveld"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese66.html",
+          "section": "11.4 The Auto-Background Feature"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese64.html",
+          "section": "11.2 Approaches to Fitting Background"
+        }
+      ]
     },
     {
       "id": 4,
@@ -85,7 +163,33 @@
       "h3": true,
       "h6": true,
       "rr": 0.5,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/PythonScript/Scripting.htm"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/PythonScript/Scripting.htm",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/PythonScript/Scripting.htm",
+          "section": "8: Add X-ray Sample broadening terms"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese81.html",
+          "section": "14.7.2 GSAS-II Microstrain Broadening Models"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/LeBail/LeBailSucrose.htm",
+          "section": "Step 5: Explore peak shape terms"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/ParameterLimits/ParameterLimitsUse.html",
+          "section": "1.2 Reset the refinement"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese83.html",
+          "section": "14.9 GSAS-II Sample Broadening Visualization"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/help/phasedata.html",
+          "section": "Data phase tab"
+        }
+      ]
     },
     {
       "id": 5,
@@ -94,7 +198,21 @@
       "h3": true,
       "h6": true,
       "rr": 1.0,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/CWCombined/Combined refinement.htm"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/CWCombined/Combined refinement.htm",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/CWCombined/Combined refinement.htm",
+          "section": "Step 8. Structure and x-ray sample displacement and 5 th Rietveld\r\nrefinement"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/TOF-CW Joint Refinement/TOF combined XN Rietveld refinement in GSAS.htm",
+          "section": "Step 4. Continued Rietveld refinement \u2013 nonstructural parameters"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/tutorials.html",
+          "section": "Rietveld refinement"
+        }
+      ]
     },
     {
       "id": 6,
@@ -103,7 +221,33 @@
       "h3": true,
       "h6": true,
       "rr": 1.0,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/RietPlot/PublicationPlot.htm"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/RietPlot/PublicationPlot.htm",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/RietPlot/PublicationPlot.htm",
+          "section": "Step 1: Read in the project file"
+        },
+        {
+          "url": "https://gsas-ii.readthedocs.io/en/latest/graphics.html",
+          "section": "15.5. GSASIIpwdplot Routines \uf0c1"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/AutoBkg/AutoBkg.html",
+          "section": "Step 1: Read data into a new project"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/PythonScript/Scripting.htm",
+          "section": "Prerequisites"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/help/applicationwindow.html",
+          "section": "GSAS-II Graphics Window"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/tutorials.html",
+          "section": "Advanced Rietveld"
+        }
+      ]
     },
     {
       "id": 7,
@@ -112,7 +256,33 @@
       "h3": true,
       "h6": true,
       "rr": 1.0,
-      "top_url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese69.html"
+      "top_url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese69.html",
+      "retrieved": [
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese69.html",
+          "section": "12.2 Sample displacement parameters"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese33.html",
+          "section": "5.1 Debye-Scherrer"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/help/powdersample.html",
+          "section": "What can I do here?"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/SeqRefine/SequentialTutorial.html",
+          "section": "2.2.A: Refine the\nSample X displacement term"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/CWInstDemo/FindProfParamCW.html",
+          "section": "Fit Lattice"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese37.html",
+          "section": "5.5 X-ray absorption in Debye-Scherrer Geometry"
+        }
+      ]
     },
     {
       "id": 8,
@@ -121,7 +291,33 @@
       "h3": true,
       "h6": true,
       "rr": 1.0,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/LeBail/LeBailSucrose.htm"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/LeBail/LeBailSucrose.htm",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/LeBail/LeBailSucrose.htm",
+          "section": "Step 6. Resetting the LeBail extracted intensities"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese111.html",
+          "section": "21.4 Le Bail Fitting"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese108.html",
+          "section": "21.1 Rietveld\u2019s Intensity Extraction Method"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese3.html",
+          "section": "1.3 What is Rietveld Analysis?"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/tutorials.html",
+          "section": "Advanced Rietveld"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/CWInstDemo/FindProfParamCW.html",
+          "section": "Turn on Le Bail fitting"
+        }
+      ]
     },
     {
       "id": 9,
@@ -130,7 +326,33 @@
       "h3": false,
       "h6": false,
       "rr": 0.0,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/PythonScript/Scripting.htm"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/PythonScript/Scripting.htm",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/PythonScript/Scripting.htm",
+          "section": "9: Add Structural and Sample Displacement Parameters"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/k_vec_tutorial/k_vec_tutorial.html",
+          "section": "Fit the atomic structure"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/k_vec_tutorial_non_zero/k_vec_tutorial_non_zero.html",
+          "section": "Fit the atomic structure"
+        },
+        {
+          "url": "https://gsas-ii.readthedocs.io/en/latest/GSASIIscriptable.html",
+          "section": "18.10. API: Complete Documentation \uf0c1"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese73.html",
+          "section": "13.2.1 Preliminaries"
+        },
+        {
+          "url": "https://gsas-ii.readthedocs.io/en/latest/GSASIIutil.html",
+          "section": "6.4.1. GSASIIlattice Classes & Routines \uf0c1"
+        }
+      ]
     },
     {
       "id": 10,
@@ -139,7 +361,21 @@
       "h3": true,
       "h6": true,
       "rr": 1.0,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/RigidBody/RigidBodyRef.html"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/RigidBody/RigidBodyRef.html",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/RigidBody/RigidBodyRef.html",
+          "section": "Step 6: Optimize the model"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/tutorials.html",
+          "section": "Advanced Rietveld"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese143.html",
+          "section": "27.5 Inserting Rigid Bodies"
+        }
+      ]
     },
     {
       "id": 11,
@@ -148,7 +384,33 @@
       "h3": true,
       "h6": true,
       "rr": 1.0,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/SeqRefine/SequentialTutorial.html"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/SeqRefine/SequentialTutorial.html",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/SeqRefine/SequentialTutorial.html",
+          "section": "Perform initial fit"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/PythonScript/Scripting.htm",
+          "section": "5: Set initial variables and refine"
+        },
+        {
+          "url": "https://gsas-ii.readthedocs.io/en/latest/GSASIIscriptable.html",
+          "section": "18.8.6. Sequential Refinement \uf0c1"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/TOF-CW Joint Refinement/TOF combined XN Rietveld refinement in GSAS.htm",
+          "section": "Step 5. Structure refinement"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/help/sequential.html",
+          "section": "Sequential Results data tree entry"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese115.html",
+          "section": "22.3 Starting a sequential fit"
+        }
+      ]
     },
     {
       "id": 12,
@@ -157,7 +419,33 @@
       "h3": true,
       "h6": true,
       "rr": 0.5,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/SeqRefine/SequentialTutorial.html"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/SeqRefine/SequentialTutorial.html",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/SeqRefine/SequentialTutorial.html",
+          "section": "Set overall Controls\nfor a sequential fit"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/SeqParametric/ParametricFitting.htm",
+          "section": "Step 1. Open the previous Sequential Fit"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/tutorials.html",
+          "section": "Parametric sequential fitting"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/ParameterLimits/ParameterLimitsUse.html",
+          "section": "Step 2. Sequential Fitting with Limits"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese117.html",
+          "section": "22.5 Parametric fitting"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese114.html",
+          "section": "22.2 Preparing for a sequential fit"
+        }
+      ]
     },
     {
       "id": 13,
@@ -166,7 +454,33 @@
       "h3": true,
       "h6": true,
       "rr": 1.0,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/SeqRefine/SequentialTutorial.html"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/SeqRefine/SequentialTutorial.html",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/SeqRefine/SequentialTutorial.html",
+          "section": "4. Examine the\nsequential refinement results."
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese116.html",
+          "section": "22.4 Sequential fit results table"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/help/sequential.html",
+          "section": "What can I do here?"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/SAseqref/Sequential Refinement of Small Angle Scattering Data.htm",
+          "section": "Step 7: Sequential refinement"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese114.html",
+          "section": "22.2 Preparing for a sequential fit"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese113.html",
+          "section": "22.1 What is a sequential fit?"
+        }
+      ]
     },
     {
       "id": 14,
@@ -175,7 +489,33 @@
       "h3": true,
       "h6": true,
       "rr": 1.0,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/SeqParametric/ParametricFitting.htm"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/SeqParametric/ParametricFitting.htm",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/SeqParametric/ParametricFitting.htm",
+          "section": "Parametric Fitting and Pseudo Variables for Sequential Fits"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese113.html",
+          "section": "22.1 What is a sequential fit?"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/help/sequential.html",
+          "section": "Sequential Results data tree entry"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese116.html",
+          "section": "22.4 Sequential fit results table"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese80.html",
+          "section": "14.6.1 GSAS-II Instrumental Profile Treatment"
+        },
+        {
+          "url": "https://gsas-ii.readthedocs.io/en/latest/GSASIIstruc.html",
+          "section": "10.1.1. GSASIIstrMain Classes & Routines \uf0c1"
+        }
+      ]
     },
     {
       "id": 15,
@@ -184,7 +524,25 @@
       "h3": true,
       "h6": true,
       "rr": 1.0,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/SeqRefine/SequentialTutorial.html"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/SeqRefine/SequentialTutorial.html",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/SeqRefine/SequentialTutorial.html",
+          "section": "6.1.B:\nTurn on refinement of the sample displacement parameter."
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese114.html",
+          "section": "22.2 Preparing for a sequential fit"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/help/sequential.html",
+          "section": "Sequential Results data tree entry"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/2DTexture/Texture analysis of 2D data in GSAS-II.htm",
+          "section": "Step 1. Clearing unwanted variables from sequential\r\nrefinement"
+        }
+      ]
     },
     {
       "id": 16,
@@ -193,7 +551,33 @@
       "h3": true,
       "h6": true,
       "rr": 1.0,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/TOF Sequential Single Peak Fit/TOF Sequential Single Peak Fit.htm"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/TOF Sequential Single Peak Fit/TOF Sequential Single Peak Fit.htm",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/TOF Sequential Single Peak Fit/TOF Sequential Single Peak Fit.htm",
+          "section": "TOF Sequential Single Peak Fits and loading curve"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese101.html",
+          "section": "18.6 Sequential Peak Fitting"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/tutorials.html",
+          "section": "Parametric sequential fitting"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/2DStrain/Strain fitting of 2D data in GSAS-II.htm",
+          "section": "Step 4: Sequential fitting of steel under load"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/SeqRefine/SequentialTutorial.html",
+          "section": "Reduce Data Range to 4.5\ndegrees"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/PDFfit-III/PDFfit-III.htm",
+          "section": "Step 7. Examination\r\nof sequential PDFfit result"
+        }
+      ]
     },
     {
       "id": 17,
@@ -202,7 +586,33 @@
       "h3": true,
       "h6": true,
       "rr": 1.0,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/SAseqref/Sequential Refinement of Small Angle Scattering Data.htm"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/SAseqref/Sequential Refinement of Small Angle Scattering Data.htm",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/SAseqref/Sequential Refinement of Small Angle Scattering Data.htm",
+          "section": "Step 1: read in the data files"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/tutorials.html",
+          "section": "Small-Angle Scattering"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/SAfit/Fitting Small Angle Scattering Data.htm",
+          "section": "Step 4 Creation\r\nand Refinement of Log Normal Particle Model"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/SeqRefine/SequentialTutorial.html",
+          "section": "6.1.C:\nTurn on refinement of the sample broadening and phase fraction\nparameters."
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/SAimages/Small Angle Image Processing.htm",
+          "section": "Step 2: Data image integration"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/help/sequential.html",
+          "section": "What can I do here?"
+        }
+      ]
     },
     {
       "id": 18,
@@ -211,7 +621,33 @@
       "h3": false,
       "h6": true,
       "rr": 0.25,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/TOF Sequential Single Peak Fit/TOF Sequential Single Peak Fit.htm"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/TOF Sequential Single Peak Fit/TOF Sequential Single Peak Fit.htm",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/TOF Sequential Single Peak Fit/TOF Sequential Single Peak Fit.htm",
+          "section": "Step 1. Import the powder data for sequential fitting"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese94.html",
+          "section": "16.1.3 Powder Data"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese113.html",
+          "section": "22.1.1 Switching to a sequential fit"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/SeqRefine/SequentialTutorial.html",
+          "section": "Read the remaining datasets."
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/help/mainmenu.html",
+          "section": "Data Menu"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese90.html",
+          "section": "15.1.2 Optional data tree entries"
+        }
+      ]
     },
     {
       "id": 19,
@@ -220,7 +656,33 @@
       "h3": true,
       "h6": true,
       "rr": 0.333,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/tutorials.html"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/tutorials.html",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/tutorials.html",
+          "section": "Structure solution"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/CFXraySingleCrystal/CFSingleCrystal.htm",
+          "section": "Step 3. Setup for\r\ncharge flipping"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/CFsucrose/Charge Flipping - sucrose.htm",
+          "section": "Prerequisite:"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/CFjadarite/Charge Flipping in GSAS.htm",
+          "section": "Prerequisite:"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/help/phasegeneral.html",
+          "section": "What can I do here?"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/TOF Charge Flipping/Charge Flipping with TOF single crystal data in GSASII.htm",
+          "section": "Step 3. Setup for charge flipping"
+        }
+      ]
     },
     {
       "id": 20,
@@ -229,7 +691,33 @@
       "h3": true,
       "h6": true,
       "rr": 1.0,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/MCsimanneal/MCSA in GSAS.htm"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/MCsimanneal/MCSA in GSAS.htm",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/MCsimanneal/MCSA in GSAS.htm",
+          "section": "Step 7. Monte Carlo/Simulated Annealing"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/help/phasegeneral.html",
+          "section": "What can I do here?"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/tutorials.html",
+          "section": "Other"
+        },
+        {
+          "url": "https://gsas-ii.readthedocs.io/en/latest/GSASIImath.html",
+          "section": "13.2. GSASIImath Classes and routines \uf0c1"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/PythonScript/Scripting.htm",
+          "section": "C. Powder Pattern Simulation"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/CFsucrose/Charge Flipping - sucrose.htm",
+          "section": "Prerequisite:"
+        }
+      ]
     },
     {
       "id": 21,
@@ -238,7 +726,33 @@
       "h3": true,
       "h6": true,
       "rr": 0.5,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/k_vec_tutorial_non_zero/k_vec_tutorial_non_zero.html"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/k_vec_tutorial_non_zero/k_vec_tutorial_non_zero.html",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/k_vec_tutorial_non_zero/k_vec_tutorial_non_zero.html",
+          "section": "Intro"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/k_vec_tutorial/k_vec_tutorial.html",
+          "section": "k-vector search"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/Magnetic-II/Magnetic-II.htm",
+          "section": "Step 4. Run k-SUBGROUPSMAG"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/Magnetic-III/Magnetic-III.htm",
+          "section": "Introduction"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/Magnetic-IV/Magnetic-IV.htm",
+          "section": "Introduction"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/Magnetic-I/Magnetic Structures-I.htm",
+          "section": "Introduction"
+        }
+      ]
     },
     {
       "id": 22,
@@ -247,7 +761,29 @@
       "h3": true,
       "h6": true,
       "rr": 1.0,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/CFXraySingleCrystal/CFSingleCrystal.htm"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/CFXraySingleCrystal/CFSingleCrystal.htm",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/CFXraySingleCrystal/CFSingleCrystal.htm",
+          "section": "Step\r\n4. Charge flipping"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/tutorials.html",
+          "section": "Structure solution"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/CFsucrose/Charge Flipping - sucrose.htm",
+          "section": "Prerequisite:"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/TOF Charge Flipping/Charge Flipping with TOF single crystal data in GSASII.htm",
+          "section": "Charge flipping\r\nwith neutron TOF single crystal data"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/CFjadarite/Charge Flipping in GSAS.htm",
+          "section": "Step 3 Charge flipping"
+        }
+      ]
     },
     {
       "id": 23,
@@ -256,7 +792,25 @@
       "h3": true,
       "h6": true,
       "rr": 0.5,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/StackingFaults-III/Stacking Faults-III.htm"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/StackingFaults-III/Stacking Faults-III.htm",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/StackingFaults-III/Stacking Faults-III.htm",
+          "section": "Step 4. Simulations\r\nof Georgia kaolinite"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/StackingFaults-II/Stacking Faults II.htm",
+          "section": "Part 1. Creating\r\nkaolinite layer"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/tutorials.html",
+          "section": "Stacking Fault Modeling"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/StackingFaults-I/Stacking Faults-I.htm",
+          "section": "Simulation 4.\r\nModelling clustering in diamond"
+        }
+      ]
     },
     {
       "id": 24,
@@ -265,7 +819,25 @@
       "h3": true,
       "h6": true,
       "rr": 1.0,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/MerohedralTwins/Merohedral twin refinement in GSAS.htm"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/MerohedralTwins/Merohedral twin refinement in GSAS.htm",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/MerohedralTwins/Merohedral twin refinement in GSAS.htm",
+          "section": "Step 2. Refinement\r\nof twinned structure"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/tutorials.html",
+          "section": "Other"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/TOF Single Crystal Refinement/TOF single crystal refinement in GSAS.htm",
+          "section": "Introduction:"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/help/phasedata.html",
+          "section": "Data phase tab"
+        }
+      ]
     },
     {
       "id": 25,
@@ -274,7 +846,33 @@
       "h3": true,
       "h6": true,
       "rr": 1.0,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/2DCalibration/Calibration of an area detector in GSAS.htm"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/2DCalibration/Calibration of an area detector in GSAS.htm",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/2DCalibration/Calibration of an area detector in GSAS.htm",
+          "section": "Step 1: read in the data file"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/help/image.html",
+          "section": "Comparison to other software"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/CalibrationTutorial/CalibrationTutorial.html",
+          "section": "Area Detector Calibration with Multiple Distances: Calibrate Detector Distances (T)"
+        },
+        {
+          "url": "https://gsas-ii.readthedocs.io/en/latest/GSASIIimage.html",
+          "section": "12.1. Summary/Contents \uf0c1"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/DeterminingWavelength/DeterminingWavelength.html",
+          "section": "Area Detector Calibration with Multiple Distances: Determine Wavelength (T)"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/2DIntegration/Integration of area detector data in GSAS.htm",
+          "section": "Integration of area detector data in GSAS-II"
+        }
+      ]
     },
     {
       "id": 26,
@@ -283,7 +881,33 @@
       "h3": true,
       "h6": true,
       "rr": 0.5,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/2DCalibration/Calibration of an area detector in GSAS.htm"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/2DCalibration/Calibration of an area detector in GSAS.htm",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/2DCalibration/Calibration of an area detector in GSAS.htm",
+          "section": "Calibration of an area detector (T)"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/DeterminingWavelength/DeterminingWavelength.html",
+          "section": "Area Detector Calibration with Multiple Distances: Determine Wavelength (T)"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/CalibrationTutorial/CalibrationTutorial.html",
+          "section": "Area Detector Calibration with Multiple Distances: Calibrate Detector Distances (T)"
+        },
+        {
+          "url": "https://gsas-ii.readthedocs.io/en/latest/GSASIIimage.html",
+          "section": "12.1. Summary/Contents \uf0c1"
+        },
+        {
+          "url": "https://gsas-ii.readthedocs.io/en/latest/GSASIIobj.html",
+          "section": "5.1. GSASIIobj Classes and routines \uf0c1"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/k_vec_tutorial_non_zero/k_vec_tutorial_non_zero.html",
+          "section": "Peak fitting"
+        }
+      ]
     },
     {
       "id": 27,
@@ -292,7 +916,33 @@
       "h3": true,
       "h6": true,
       "rr": 1.0,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/CWInstDemo/FindProfParamCW.html"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/CWInstDemo/FindProfParamCW.html",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/CWInstDemo/FindProfParamCW.html",
+          "section": "Read in the Diffraction Data"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese94.html",
+          "section": "16.1.3 Powder Data"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/TOF Calibration/Calibration of a TOF powder diffractometer.htm",
+          "section": "Step 5. Make instrument parameter file"
+        },
+        {
+          "url": "https://gsas-ii.readthedocs.io/en/latest/objvarorg.html",
+          "section": "3.3.7.1. CW Instrument Parameters \uf0c1"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/tutorials.html",
+          "section": "Powder diffractometer calibration"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/help/mainmenu.html",
+          "section": "Import Menu"
+        }
+      ]
     },
     {
       "id": 28,
@@ -301,7 +951,33 @@
       "h3": true,
       "h6": true,
       "rr": 1.0,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/FPAfit/FPAfit.htm"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/FPAfit/FPAfit.htm",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/FPAfit/FPAfit.htm",
+          "section": "Determining Profile\nParameters from Fundamental Parameters"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/CWInstDemo/FindProfParamCW.html",
+          "section": "Refine Peak Areas"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese85.html",
+          "section": "14.11 FPA Generation of Instrumental Terms"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatech18.html",
+          "section": "Chapter\u00a018 Peak fitting"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese78.html",
+          "section": "14.4 Approaches for peak fitting functions"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/help/mainmenu.html",
+          "section": "Import Menu"
+        }
+      ]
     },
     {
       "id": 29,
@@ -310,7 +986,33 @@
       "h3": true,
       "h6": true,
       "rr": 1.0,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/2DIntegration/Integration of area detector data in GSAS.htm"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/2DIntegration/Integration of area detector data in GSAS.htm",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/2DIntegration/Integration of area detector data in GSAS.htm",
+          "section": "Step 3: Perform integration"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/2DTexture/Texture analysis of 2D data in GSAS-II.htm",
+          "section": "Step 1. Image input & integration"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/CalibrationTutorial/CalibrationTutorial.html",
+          "section": "Area Detector Calibration with Multiple Distances: Calibrate Detector Distances (T)"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/2DCalibration/Calibration of an area detector in GSAS.htm",
+          "section": "Step 1: read in the data file"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/help/mainmenu.html",
+          "section": "Data Menu"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/PythonScript/Scripting.htm",
+          "section": "C. Powder Pattern Simulation"
+        }
+      ]
     },
     {
       "id": 30,
@@ -319,7 +1021,17 @@
       "h3": true,
       "h6": true,
       "rr": 1.0,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/CalibrationTutorial/CalibrationTutorial.html"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/CalibrationTutorial/CalibrationTutorial.html",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/CalibrationTutorial/CalibrationTutorial.html",
+          "section": "Area Detector Calibration with Multiple Distances: Calibrate Detector Distances (T)"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/DeterminingWavelength/DeterminingWavelength.html",
+          "section": "Step 3: Calibrating all Images"
+        }
+      ]
     },
     {
       "id": 31,
@@ -328,7 +1040,17 @@
       "h3": true,
       "h6": true,
       "rr": 1.0,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/PythonScript/Scripting.htm"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/PythonScript/Scripting.htm",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/PythonScript/Scripting.htm",
+          "section": "Prerequisites"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/PythonScript/CommandLine.htm",
+          "section": "Prerequisites"
+        }
+      ]
     },
     {
       "id": 32,
@@ -337,7 +1059,33 @@
       "h3": true,
       "h6": true,
       "rr": 1.0,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/PythonScript/CommandLine.htm"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/PythonScript/CommandLine.htm",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/PythonScript/CommandLine.htm",
+          "section": "Prerequisites"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/install-python.html",
+          "section": "1.6.1.3.3. GSAS2PKG Conda Package \u00b6"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/install_dev.html",
+          "section": "1.9.1.4. Running GSAS-II from your forked copy \u00b6"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/PythonScript/Scripting.htm",
+          "section": "2: Create a GSAS-II project"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/install-g2f-linux.html",
+          "section": "1.3.1. Linux GSAS2MAIN Installation Details \u00b6"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/help/mainmenu.html",
+          "section": "File Menu"
+        }
+      ]
     },
     {
       "id": 33,
@@ -346,7 +1094,21 @@
       "h3": true,
       "h6": true,
       "rr": 1.0,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/PythonScript/Scripting.htm"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/PythonScript/Scripting.htm",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/PythonScript/Scripting.htm",
+          "section": "Running a GSAS-II Refinement From a Python Script"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/k_vec_tutorial/k_vec_tutorial.html",
+          "section": "Load structural\ninformation & inital refinement"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/SeqRefine/SequentialTutorial.html",
+          "section": "Perform initial fit"
+        }
+      ]
     },
     {
       "id": 34,
@@ -355,7 +1117,29 @@
       "h3": true,
       "h6": true,
       "rr": 0.5,
-      "top_url": "https://gsas-ii.readthedocs.io/en/latest/GSASIIutil.html"
+      "top_url": "https://gsas-ii.readthedocs.io/en/latest/GSASIIutil.html",
+      "retrieved": [
+        {
+          "url": "https://gsas-ii.readthedocs.io/en/latest/GSASIIutil.html",
+          "section": "6.1.1. GSASIIpath Classes & Routines \uf0c1"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/PythonScript/Scripting.htm",
+          "section": "Running a GSAS-II Refinement From a Python Script"
+        },
+        {
+          "url": "https://gsas-ii.readthedocs.io/en/latest/GSASIIscriptable.html",
+          "section": "18.10. API: Complete Documentation \uf0c1"
+        },
+        {
+          "url": "https://gsas-ii.readthedocs.io/en/latest/GSASIIscripts.html",
+          "section": "19.11.1. gitstrap.py \uf0c1"
+        },
+        {
+          "url": "https://gsas-ii.readthedocs.io/en/latest/GSASIIGUI.html",
+          "section": "7.1. G2.py: Routine to start GSAS-II \uf0c1"
+        }
+      ]
     },
     {
       "id": 35,
@@ -364,7 +1148,25 @@
       "h3": true,
       "h6": true,
       "rr": 0.5,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/PythonScript/Scripting.htm"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/PythonScript/Scripting.htm",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/PythonScript/Scripting.htm",
+          "section": "10: Change Data Limits; Vary Gaussian Profile Terms"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/ParameterLimits/ParameterLimitsUse.html",
+          "section": "Introduction"
+        },
+        {
+          "url": "https://gsas-ii.readthedocs.io/en/latest/GSASIIscriptable.html",
+          "section": "18.4.3. Class G2Project \uf0c1"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/PythonScript/CommandLine.htm",
+          "section": "2: Create a JSON file to conduct the refinement"
+        }
+      ]
     },
     {
       "id": 36,
@@ -373,7 +1175,33 @@
       "h3": true,
       "h6": true,
       "rr": 1.0,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/CIFtutorial/CIFtutorial.html"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/CIFtutorial/CIFtutorial.html",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/CIFtutorial/CIFtutorial.html",
+          "section": "Part\r\n10. Create the CIF"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese123.html",
+          "section": "23.3 GSAS-II CIF Exports"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/k_vec_isodistort/k_vec_isodistort.html",
+          "section": "Refinement\nof the Parent Phase against the Subgroup Data"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/PythonScript/CommandLine.htm",
+          "section": "Prerequisites"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/MerohedralTwins/Merohedral twin refinement in GSAS.htm",
+          "section": "Step 1. Setup for\r\nrefinement"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/PythonScript/Scripting.htm",
+          "section": "Running a GSAS-II Refinement From a Python Script"
+        }
+      ]
     },
     {
       "id": 37,
@@ -382,7 +1210,33 @@
       "h3": true,
       "h6": true,
       "rr": 0.5,
-      "top_url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese94.html"
+      "top_url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese94.html",
+      "retrieved": [
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese94.html",
+          "section": "16.1.3 Powder Data"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatech16.html",
+          "section": "Chapter\u00a016 Importing and Exporting Data"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/Simulation/SimTutorial.htm",
+          "section": "Step 3: Set Scale Factor/Phase Fractions"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese95.html",
+          "section": "16.2.3 Powder Data"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/help/mainmenu.html",
+          "section": "Import Menu"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese92.html",
+          "section": "15.3 Powder diffraction (PWDR) child entries"
+        }
+      ]
     },
     {
       "id": 38,
@@ -391,7 +1245,33 @@
       "h3": true,
       "h6": true,
       "rr": 1.0,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/RietPlot/PublicationPlot.htm"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/RietPlot/PublicationPlot.htm",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/RietPlot/PublicationPlot.htm",
+          "section": "Step 1: Read in the project file"
+        },
+        {
+          "url": "https://gsas-ii.readthedocs.io/en/latest/graphics.html",
+          "section": "15.5. GSASIIpwdplot Routines \uf0c1"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese95.html",
+          "section": "16.2.1 Project exports"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/help/applicationwindow.html",
+          "section": "GSAS-II Graphics Window"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese57.html",
+          "section": "8.4 GSAS-II Projects"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/bug.html",
+          "section": "4.2. How to report \u00b6"
+        }
+      ]
     },
     {
       "id": 39,
@@ -400,7 +1280,21 @@
       "h3": true,
       "h6": true,
       "rr": 1.0,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/SeqRefine/SequentialTutorial.html"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/SeqRefine/SequentialTutorial.html",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/SeqRefine/SequentialTutorial.html",
+          "section": "Perform initial fit"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/help/sequential.html",
+          "section": "Sequential Results data tree entry"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/SAseqref/Sequential Refinement of Small Angle Scattering Data.htm",
+          "section": "Step 7: Sequential refinement"
+        }
+      ]
     },
     {
       "id": 40,
@@ -409,7 +1303,33 @@
       "h3": true,
       "h6": true,
       "rr": 1.0,
-      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/Simulation/SimTutorial.htm"
+      "top_url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/Simulation/SimTutorial.htm",
+      "retrieved": [
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/Simulation/SimTutorial.htm",
+          "section": "Step 6: Simulate the Pattern"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese94.html",
+          "section": "16.1.3 Powder Data"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/PythonScript/Scripting.htm",
+          "section": "C. Powder Pattern Simulation"
+        },
+        {
+          "url": "https://advancedphotonsource.github.io/GSAS-II-tutorials/tutorials.html",
+          "section": "Rietveld refinement"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatech16.html",
+          "section": "Chapter\u00a016 Importing and Exporting Data"
+        },
+        {
+          "url": "https://briantoby.github.io/PowderCrystallography/HTML-templatese55.html",
+          "section": "8.2.2 The GSAS-II graphics window"
+        }
+      ]
     }
   ]
 }

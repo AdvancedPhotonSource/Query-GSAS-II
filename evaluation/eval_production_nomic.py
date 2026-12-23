@@ -71,6 +71,7 @@ def main():
         per_question.append({
             "id": q["id"], "category": cat, "h1": h1, "h3": h3, "h6": h6,
             "rr": round(rr, 3), "top_url": urls[0] if urls else None,
+            "retrieved": [{"url": s["url"], "section": s["section"]} for s in sources],
         })
         print(f"  Q{q['id']:>2} [{cat:<11}] @1={int(h1)} @3={int(h3)} @6={int(h6)} rr={rr:.2f}  {urls[0] if urls else ''}")
 

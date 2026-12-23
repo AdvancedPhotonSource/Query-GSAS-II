@@ -1,13 +1,5 @@
 [
   {
-    "model": "BAAI/bge-base-en-v1.5",
-    "label": "bge-base-en-v1.5 (baseline, 768-dim)",
-    "R@1": 0.5,
-    "R@3": 0.825,
-    "R@6": 0.975,
-    "MRR": 0.661
-  },
-  {
     "model": "nomic-ai/nomic-embed-text-v1",
     "label": "nomic-embed-text-v1  (768-dim, US)",
     "R@1": 0.35,
