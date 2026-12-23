@@ -17,9 +17,3 @@ and 2 were marked "With corrections" (a label from an earlier draft of the
 sheet) and are counted as "Needs improvement". Counts for items 1-20:
 OK 7, Needs improvement 12, Wrong 1. Item 21 (the Figure 2 question) was
 rated OK and is reported separately.
-
-The reviewer's summary, from his covering note: most answers have problems,
-many due to documentation being unclear, or to the answer assuming an
-interface in which a command opens a dialog for input, whereas GSAS-II
-often works by selecting a data-tree item, which changes the window; most
-answers would nonetheless help a user find content related to the question.
