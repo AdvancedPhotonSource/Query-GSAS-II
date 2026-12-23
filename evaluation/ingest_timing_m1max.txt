@@ -1,0 +1,17 @@
+Full ingestion timing, 2026-12-23, Apple M1 Max (10 cores), OMP_NUM_THREADS=8
+Command: OMP_NUM_THREADS=8 GSAS_QUERY_DATA_DIR=<empty dir with the embedding model pre-copied> /usr/bin/time -p python -m gsas_query.ingest --manual --book --reset
+gsas_query version 0.4.4; documentation fetched live from the web during the run.
+
+start 2026-12-23 11:28:53
+exit 0
+end 2026-12-23 11:42:21
+real 807.68
+user 3541.68
+sys 107.23
+
+Totals for GSAS-II Home pages: words=22635, chunks=329
+Totals for GSAS-II Help pages: words=55390, chunks=566
+Totals for GSAS-II tutorials: words=172682, chunks=1340
+Totals for GSAS-II programmers' manual: words=146760, chunks=2793
+Totals for Powder Diff. Cryst. Book book: words=121840, chunks=840
+Database size:  74M
